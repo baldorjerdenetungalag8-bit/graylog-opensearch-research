@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "config": {
+    "phase": "T07A03",
+    "run_id": "T07A03M200FB0DED6E",
+    "rate_each": 100,
+    "count_each": 30000,
+    "load_seconds": 300,
+    "monitor_seconds": 390,
+    "interval_seconds": 5,
+    "index": [
+      "linux-server-index-set_0",
+      "windows-server-index-set_0"
+    ],
+    "rate_tolerance_pct": 5,
+    "max_wrapper_start_skew_s": 5,
+    "min_post_replay_monitor_s": 30,
+    "remote_dir": "/home/graylog-server/BKK_Experiments/T07/results/T07A03M200FB0DED6E"
+  },
+  "replay": {
+    "L": {
+      "generated": 30000,
+      "actual_rate": 100.0,
+      "duration_s": 300.0,
+      "wrapper_start": "2026-12-08T19:44:04.176436+00:00",
+      "wrapper_end": "2026-12-08T19:49:04.336153+00:00",
+      "rate_pass": true,
+      "exit_code": 0
+    },
+    "W": {
+      "generated": 30000,
+      "actual_rate": 99.99,
+      "duration_s": 300.0445076,
+      "wrapper_start": "2026-12-08T19:44:05.602654+00:00",
+      "wrapper_end": "2026-12-08T19:49:06.134610+00:00",
+      "rate_pass": true,
+      "exit_code": 0
+    }
+  },
+  "monitoring": {
+    "samples": 79,
+    "wrapper_start_skew_s": 1.426218,
+    "pre_replay_s": 11.078587,
+    "post_replay_s": 76.971313,
+    "peak_journal": 330,
+    "final_journal": 0,
+    "index_failure_delta": 0,
+    "output_failure_delta": 0
+  },
+  "validation": {
+    "L": {
+      "measurement": {
+        "timestamp": "2026-12-09T03:50:31.918107+08:00",
+        "run_id": "T07A03M200FB0DED6EL",
+        "index": "*",
+        "expected": 30000,
+        "indexed": 30000,
+        "retrieved": 30000,
+        "unique": 30000,
+        "missing": 0,
+        "duplicates": 0,
+        "unexpected": 0,
+        "invalid": 0,
+        "completeness_pct": 100.0,
+        "search_pages": 6,
+        "first_page_took_ms": 801,
+        "total_pages_took_ms": 1635,
+        "client_retrieval_ms": 3439.7,
+        "status": "PASS"
+      },
+      "distribution": [
+        {
+          "key": "linux-server-index-set_0",
+          "doc_count": 30000
+        }
+      ],
+      "pass": true
+    },
+    "W": {
+      "measurement": {
+        "timestamp": "2026-12-09T03:50:38.278210+08:00",
+        "run_id": "T07A03M200FB0DED6EW",
+        "index": "*",
+        "expected": 30000,
+        "indexed": 30000,
+        "retrieved": 30000,
+        "unique": 30000,
+        "missing": 0,
+        "duplicates": 0,
+        "unexpected": 0,
+        "invalid": 0,
+        "completeness_pct": 100.0,
+        "search_pages": 6,
+        "first_page_took_ms": 155,
+        "total_pages_took_ms": 1069,
+        "client_retrieval_ms": 2612.37,
+        "status": "PASS"
+      },
+      "distribution": [
+        {
+          "key": "windows-server-index-set_0",
+          "doc_count": 30000
+        }
+      ],
+      "pass": true
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,43 @@
+{
+  "checked_at_utc": "2026-12-09T15:00:01.304515+00:00",
+  "from_utc": "2026-12-08 14:00:00.000",
+  "until_utc": "2026-12-09 14:00:00.000",
+  "index_scope": "linux-server-index-set_*,windows-server-index-set_*",
+  "queries": {
+    "Total Messages": "(source:\"linux-server\" OR source:\"windows-server\")",
+    "Linux Messages": "source:\"linux-server\"",
+    "Windows Messages": "source:\"windows-server\"",
+    "Linux SSH Failed Login": "source:\"linux-server\" AND message:\"Failed password\"",
+    "Linux SSH With Username": "source:\"linux-server\" AND message:\"Failed password\" AND _exists_:ssh_username",
+    "Linux SSH With IP": "source:\"linux-server\" AND message:\"Failed password\" AND _exists_:ssh_src_ip",
+    "Linux Service Failure Candidates": "source:\"linux-server\" AND (message:\"Failed to start\" OR message:\"Failed with result\" OR message:\"Main process exited\")",
+    "Linux OOM Candidates": "source:\"linux-server\" AND (message:\"Out of memory\" OR message:\"oom-kill\" OR message:\"Killed process\")",
+    "Windows Successful Logon": "source:\"windows-server\" AND Channel:Security AND EventID:4624",
+    "Windows Failed Logon": "source:\"windows-server\" AND Channel:Security AND EventID:4625",
+    "Windows Failed Logon With Account": "source:\"windows-server\" AND Channel:Security AND EventID:4625 AND _exists_:TargetUserName",
+    "Windows Failed Logon With IP": "source:\"windows-server\" AND Channel:Security AND EventID:4625 AND _exists_:IpAddress AND NOT IpAddress:\"-\"",
+    "Windows Security": "source:\"windows-server\" AND Channel:Security",
+    "Windows System": "source:\"windows-server\" AND Channel:System",
+    "Windows Application": "source:\"windows-server\" AND Channel:Application",
+    "Windows Service Failure Candidates": "source:\"windows-server\" AND Channel:System AND EventID:(7000 OR 7001 OR 7031 OR 7034)"
+  },
+  "counts": {
+    "Total Messages": 2307288,
+    "Linux Messages": 1186764,
+    "Windows Messages": 1120524,
+    "Linux SSH Failed Login": 350215,
+    "Linux SSH With Username": 350203,
+    "Linux SSH With IP": 350203,
+    "Linux Service Failure Candidates": 18,
+    "Linux OOM Candidates": 0,
+    "Windows Successful Logon": 664,
+    "Windows Failed Logon": 0,
+    "Windows Failed Logon With Account": 0,
+    "Windows Failed Logon With IP": 0,
+    "Windows Security": 3707,
+    "Windows System": 435,
+    "Windows Application": 176,
+    "Windows Service Failure Candidates": 0
+  },
+  "source_count_consistency": "PASS"
+}

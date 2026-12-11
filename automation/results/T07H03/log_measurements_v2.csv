@@ -1,0 +1,2 @@
+timestamp,run_id,index,expected,indexed,retrieved,unique,missing,duplicates,unexpected,invalid,completeness_pct,search_pages,first_page_took_ms,total_pages_took_ms,client_retrieval_ms,status
+2026-12-09T19:36:56.280193+08:00,T07H03W1000B502871W,*,18000,17999,17999,17999,1,0,0,0,99.9944,4,1137,1821,2908.37,FAIL

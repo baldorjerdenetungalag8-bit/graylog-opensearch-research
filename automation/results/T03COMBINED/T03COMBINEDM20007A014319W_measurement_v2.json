@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "timestamp": "2026-12-01T02:48:56.555704+08:00",
+    "run_id": "T03COMBINEDM20007A014319W",
+    "index": "graylog_9",
+    "expected": 60000,
+    "indexed": 60000,
+    "retrieved": 60000,
+    "unique": 60000,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpected": 0,
+    "invalid": 0,
+    "completeness_pct": 100.0,
+    "search_pages": 12,
+    "first_page_took_ms": 244,
+    "total_pages_took_ms": 3077,
+    "client_retrieval_ms": 6101.66,
+    "status": "PASS"
+  },
+  "missing_sequences": [],
+  "unexpected_sequences": [],
+  "duplicate_sequences": {},
+  "page_took_ms": [
+    244,
+    292,
+    264,
+    308,
+    282,
+    257,
+    289,
+    246,
+    254,
+    241,
+    223,
+    177
+  ]
+}

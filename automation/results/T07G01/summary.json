@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "config": {
+    "phase": "T07G01",
+    "run_id": "T07G01W10011625945",
+    "rate_each": 100,
+    "count_each": 18000,
+    "load_seconds": 180,
+    "monitor_seconds": 390,
+    "interval_seconds": 5,
+    "index": [
+      "linux-server-index-set_0",
+      "windows-server-index-set_0"
+    ],
+    "rate_tolerance_pct": 5,
+    "max_wrapper_start_skew_s": 5,
+    "min_post_replay_monitor_s": 30,
+    "remote_dir": "/home/graylog-server/BKK_Experiments/T07/results/T07G01W10011625945"
+  },
+  "replay": {
+    "W": {
+      "generated": 18000,
+      "actual_rate": 99.99,
+      "duration_s": 180.0194632,
+      "wrapper_start": "2026-12-08T22:36:51.100487+00:00",
+      "wrapper_end": "2026-12-08T22:39:51.605624+00:00",
+      "rate_pass": true,
+      "exit_code": 0
+    }
+  },
+  "monitoring": {
+    "samples": 79,
+    "wrapper_start_skew_s": 0.0,
+    "pre_replay_s": 12.52604,
+    "post_replay_s": 197.115784,
+    "peak_journal": 324,
+    "final_journal": 0,
+    "index_failure_delta": 0,
+    "output_failure_delta": 0
+  },
+  "validation": {
+    "W": {
+      "measurement": {
+        "timestamp": "2026-12-09T06:43:17.130954+08:00",
+        "run_id": "T07G01W10011625945W",
+        "index": "*",
+        "expected": 18000,
+        "indexed": 18000,
+        "retrieved": 18000,
+        "unique": 18000,
+        "missing": 0,
+        "duplicates": 0,
+        "unexpected": 0,
+        "invalid": 0,
+        "completeness_pct": 100.0,
+        "search_pages": 4,
+        "first_page_took_ms": 631,
+        "total_pages_took_ms": 1775,
+        "client_retrieval_ms": 2924.24,
+        "status": "PASS"
+      },
+      "distribution": [
+        {
+          "key": "windows-server-index-set_0",
+          "doc_count": 18000
+        }
+      ],
+      "pass": true
+    }
+  },
+  "errors": []
+}

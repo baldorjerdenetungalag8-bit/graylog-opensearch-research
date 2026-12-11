@@ -1,0 +1,18 @@
+{
+  "phase": "T05A2",
+  "index": "t05-win-base_2",
+  "run_id": "T05A2W100073672A9EW",
+  "documents": 60056,
+  "extra_documents": 56,
+  "storage_growth_bytes": 17988745,
+  "storage_growth_mib": 17.155404090881348,
+  "bytes_per_document": 299.53285267084055,
+  "indexing_operations": 60056,
+  "indexing_time_ms": 12169,
+  "ms_per_indexing_operation": 0.20262754762221927,
+  "index_failed": 0,
+  "segments": 10,
+  "current_merges": 0,
+  "first_page_took_ms": 286,
+  "client_retrieval_ms": 5539.87
+}

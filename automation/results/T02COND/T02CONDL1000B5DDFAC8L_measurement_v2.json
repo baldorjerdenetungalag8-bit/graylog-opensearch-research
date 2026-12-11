@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "timestamp": "2026-12-01T01:28:31.896047+08:00",
+    "run_id": "T02CONDL1000B5DDFAC8L",
+    "index": "graylog_8",
+    "expected": 60000,
+    "indexed": 60000,
+    "retrieved": 60000,
+    "unique": 60000,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpected": 0,
+    "invalid": 0,
+    "completeness_pct": 100.0,
+    "search_pages": 12,
+    "first_page_took_ms": 249,
+    "total_pages_took_ms": 3229,
+    "client_retrieval_ms": 6794.39,
+    "status": "PASS"
+  },
+  "missing_sequences": [],
+  "unexpected_sequences": [],
+  "duplicate_sequences": {},
+  "page_took_ms": [
+    249,
+    292,
+    296,
+    298,
+    249,
+    252,
+    255,
+    263,
+    277,
+    258,
+    266,
+    274
+  ]
+}

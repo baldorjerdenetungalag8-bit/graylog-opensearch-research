@@ -1,0 +1,10 @@
+{
+  "samples": 79,
+  "wrapper_start_skew_s": 0.0,
+  "pre_replay_s": 11.505194,
+  "post_replay_s": 198.405651,
+  "peak_journal": 186,
+  "final_journal": 0,
+  "index_failure_delta": 0,
+  "output_failure_delta": 0
+}

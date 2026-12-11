@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "timestamp": "2026-12-01T03:31:18.475064+08:00",
+    "run_id": "T03SPLITM200093D02E06W",
+    "index": "windows-server-index-set_0",
+    "expected": 60000,
+    "indexed": 60000,
+    "retrieved": 60000,
+    "unique": 60000,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpected": 0,
+    "invalid": 0,
+    "completeness_pct": 100.0,
+    "search_pages": 12,
+    "first_page_took_ms": 142,
+    "total_pages_took_ms": 1916,
+    "client_retrieval_ms": 4995.89,
+    "status": "PASS"
+  },
+  "missing_sequences": [],
+  "unexpected_sequences": [],
+  "duplicate_sequences": {},
+  "page_took_ms": [
+    142,
+    278,
+    350,
+    126,
+    155,
+    100,
+    125,
+    130,
+    133,
+    129,
+    130,
+    118
+  ]
+}

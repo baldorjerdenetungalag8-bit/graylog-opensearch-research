@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "timestamp": "2026-12-01T03:35:00.700308+08:00",
+    "run_id": "T03SPLITM200084BCF606L",
+    "index": "linux-server-index-set_0",
+    "expected": 60000,
+    "indexed": 60000,
+    "retrieved": 60000,
+    "unique": 60000,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpected": 0,
+    "invalid": 0,
+    "completeness_pct": 100.0,
+    "search_pages": 12,
+    "first_page_took_ms": 212,
+    "total_pages_took_ms": 1518,
+    "client_retrieval_ms": 5037.32,
+    "status": "PASS"
+  },
+  "missing_sequences": [],
+  "unexpected_sequences": [],
+  "duplicate_sequences": {},
+  "page_took_ms": [
+    212,
+    173,
+    116,
+    115,
+    106,
+    140,
+    121,
+    114,
+    97,
+    120,
+    90,
+    114
+  ]
+}

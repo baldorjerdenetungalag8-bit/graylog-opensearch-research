@@ -1,0 +1,3 @@
+﻿target_rate,repetitions,generated,indexed,missing,duplicates,mean_peak_journal,std_peak_journal,max_peak_journal,mean_completeness_pct
+200,3,180000,180000,0,0,356.333,39.703,402,100.0
+2000,3,1800000,1800000,0,0,1332.333,252.619,1537,100.0

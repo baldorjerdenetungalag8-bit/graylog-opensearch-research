@@ -1,0 +1,13 @@
+﻿case,username,expected_failed,expected_normal,expected_event,indexed_failed,indexed_normal,field_validation,input_validity,event_count,detected,classification,detection_latency_s
+A1,t08bkk1ff7e1aea1,0,3,False,0,3,True,True,0,False,TN,
+A2,t08bkk1ff7e1aea2,0,3,False,0,3,True,True,0,False,TN,
+A3,t08bkk1ff7e1aea3,0,3,False,0,3,True,True,0,False,TN,
+B1,t08bkk1ff7e1aeb1,2,0,False,2,0,True,True,0,False,TN,
+B2,t08bkk1ff7e1aeb2,2,0,False,2,0,True,True,0,False,TN,
+B3,t08bkk1ff7e1aeb3,2,0,False,2,0,True,True,0,False,TN,
+C1,t08bkk1ff7e1aec1,3,0,True,3,0,True,True,5,True,TP,6.507335
+C2,t08bkk1ff7e1aec2,3,0,True,3,0,True,True,5,True,TP,5.735556
+C3,t08bkk1ff7e1aec3,3,0,True,3,0,True,True,5,True,TP,4.963704
+D1,t08bkk1ff7e1aed1,4,0,True,4,0,True,True,4,True,TP,59.37814
+D2,t08bkk1ff7e1aed2,4,0,True,4,0,True,True,5,True,TP,58.352507
+D3,t08bkk1ff7e1aed3,4,0,True,4,0,True,True,5,True,TP,57.326758

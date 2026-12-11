@@ -1,0 +1,9 @@
+{
+  "outage_seconds": 60.02083901595324,
+  "rejected_packets": 3,
+  "rule_removed": true,
+  "visibility_poll_samples": 30,
+  "full_run_visible_after_restore_s": 64.015159,
+  "missing": 0,
+  "duplicates": 0
+}

@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "timestamp": "2026-12-01T03:25:47.888018+08:00",
+    "run_id": "T03SPLITM200D31B50E8W",
+    "index": "windows-server-index-set_0",
+    "expected": 6000,
+    "indexed": 6000,
+    "retrieved": 6000,
+    "unique": 6000,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpected": 0,
+    "invalid": 0,
+    "completeness_pct": 100.0,
+    "search_pages": 2,
+    "first_page_took_ms": 241,
+    "total_pages_took_ms": 285,
+    "client_retrieval_ms": 807.97,
+    "status": "PASS"
+  },
+  "missing_sequences": [],
+  "unexpected_sequences": [],
+  "duplicate_sequences": {},
+  "page_took_ms": [
+    241,
+    44
+  ]
+}

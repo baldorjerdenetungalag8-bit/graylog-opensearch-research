@@ -1,0 +1,23 @@
+{
+  "run_id": "439022b8",
+  "experiment_validity": "REVIEW_REQUIRED",
+  "generated": 36,
+  "indexed": 36,
+  "cases": 12,
+  "confusion_matrix": {
+    "TP": 0,
+    "TN": 3,
+    "FP": 0,
+    "FN": 0,
+    "INVALID": 9
+  },
+  "accuracy": 1.0,
+  "precision": null,
+  "recall": null,
+  "f1_score": null,
+  "latency_mean_s": null,
+  "latency_median_s": null,
+  "latency_min_s": null,
+  "latency_max_s": null,
+  "notification_delivery_tested": false
+}

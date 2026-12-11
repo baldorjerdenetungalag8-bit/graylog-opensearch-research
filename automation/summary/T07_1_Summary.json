@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "total_runs": 6,
+  "total_generated": 1980000,
+  "total_indexed": 1980000,
+  "total_missing": 0,
+  "total_duplicates": 0,
+  "groups": [
+    {
+      "target_rate": 200,
+      "repetitions": 3,
+      "generated": 180000,
+      "indexed": 180000,
+      "missing": 0,
+      "duplicates": 0,
+      "mean_peak_journal": 356.333,
+      "std_peak_journal": 39.703,
+      "max_peak_journal": 402,
+      "mean_completeness_pct": 100.0
+    },
+    {
+      "target_rate": 2000,
+      "repetitions": 3,
+      "generated": 1800000,
+      "indexed": 1800000,
+      "missing": 0,
+      "duplicates": 0,
+      "mean_peak_journal": 1332.333,
+      "std_peak_journal": 252.619,
+      "max_peak_journal": 1537,
+      "mean_completeness_pct": 100.0
+    }
+  ]
+}

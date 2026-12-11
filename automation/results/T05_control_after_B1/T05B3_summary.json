@@ -1,0 +1,18 @@
+{
+  "phase": "T05B3",
+  "index": "t05-win-opt_4",
+  "run_id": "T05B3W1000B1528936W",
+  "documents": 60048,
+  "extra_documents": 48,
+  "storage_growth_bytes": 17721210,
+  "storage_growth_mib": 16.9002628326416,
+  "bytes_per_document": 295.1174060751399,
+  "indexing_operations": 60048,
+  "indexing_time_ms": 11230,
+  "ms_per_indexing_operation": 0.18701705302424726,
+  "index_failed": 0,
+  "segments": 2,
+  "current_merges": 0,
+  "first_page_took_ms": 277,
+  "client_retrieval_ms": 5374.97
+}

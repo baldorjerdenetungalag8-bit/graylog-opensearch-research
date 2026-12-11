@@ -1,0 +1,43 @@
+{
+  "run_id": "4fee2c61",
+  "event_definition_id": "6b199a6628551a1fcc92bc07",
+  "experiment_validity": "PASS",
+  "cases": 12,
+  "confusion_matrix": {
+    "TP": 6,
+    "TN": 6,
+    "FP": 0,
+    "FN": 0,
+    "INVALID": 0
+  },
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "event_count": 30,
+  "source_oom": 6,
+  "indexed_oom": 6,
+  "source_kernel_memcg": 6,
+  "indexed_kernel_memcg": 6,
+  "kernel_index_validation": true,
+  "latency_mean_s": 50.8983385,
+  "latency_median_s": 50.8342935,
+  "latency_min_s": 43.019921,
+  "latency_max_s": 58.837712,
+  "unmatched_events": 0,
+  "notification_delivery_tested": false,
+  "latency_reference": "source systemd journal Failed with result oom-kill realtime timestamp to first event timestamp_processing",
+  "scope": "bounded memory cgroup only; not host OOM",
+  "health_before": {
+    "MemTotal": "16375600 kB",
+    "MemAvailable": "15710360 kB",
+    "SwapTotal": "4008956 kB",
+    "SwapFree": "4008956 kB"
+  },
+  "health_after": {
+    "MemTotal": "16375600 kB",
+    "MemAvailable": "15620268 kB",
+    "SwapTotal": "4008956 kB",
+    "SwapFree": "4008956 kB"
+  }
+}

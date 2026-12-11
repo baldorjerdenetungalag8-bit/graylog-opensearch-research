@@ -1,0 +1,27 @@
+{
+  "summary": {
+    "timestamp": "2026-12-01T03:20:38.139926+08:00",
+    "run_id": "T03SPLITPILOTPILOTB2265C7BL",
+    "index": "linux-server-index-set_0",
+    "expected": 100,
+    "indexed": 100,
+    "retrieved": 100,
+    "unique": 100,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpected": 0,
+    "invalid": 0,
+    "completeness_pct": 100.0,
+    "search_pages": 1,
+    "first_page_took_ms": 10,
+    "total_pages_took_ms": 10,
+    "client_retrieval_ms": 214.87,
+    "status": "PASS"
+  },
+  "missing_sequences": [],
+  "unexpected_sequences": [],
+  "duplicate_sequences": {},
+  "page_took_ms": [
+    10
+  ]
+}

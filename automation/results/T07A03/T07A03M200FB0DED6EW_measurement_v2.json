@@ -1,0 +1,32 @@
+{
+  "summary": {
+    "timestamp": "2026-12-09T03:50:38.278210+08:00",
+    "run_id": "T07A03M200FB0DED6EW",
+    "index": "*",
+    "expected": 30000,
+    "indexed": 30000,
+    "retrieved": 30000,
+    "unique": 30000,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpected": 0,
+    "invalid": 0,
+    "completeness_pct": 100.0,
+    "search_pages": 6,
+    "first_page_took_ms": 155,
+    "total_pages_took_ms": 1069,
+    "client_retrieval_ms": 2612.37,
+    "status": "PASS"
+  },
+  "missing_sequences": [],
+  "unexpected_sequences": [],
+  "duplicate_sequences": {},
+  "page_took_ms": [
+    155,
+    243,
+    211,
+    161,
+    155,
+    144
+  ]
+}

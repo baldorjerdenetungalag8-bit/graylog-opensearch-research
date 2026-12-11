@@ -1,0 +1,81 @@
+{
+  "baseline_index": "linux-server-index-set_0",
+  "optimized_index": "t05-linux-opt_0",
+  "baseline_run_id": "T05LINUXBASEBA699E7D",
+  "optimized_run_id": "T05LINUXOPT4DC3D79B",
+  "unique_per_condition": 1000,
+  "payload_agreement": 1000,
+  "field_pairs_equal": 214,
+  "both_fields_absent": 786,
+  "raw_failed_password_checked_baseline": 214,
+  "raw_failed_password_checked_optimized": 214,
+  "cidr_selection": "most frequent observed IPv4 /24 or IPv6 /64; lexical tie break",
+  "cidr": "187.141.143.0/24",
+  "queries": {
+    "CIDR": {
+      "baseline": {
+        "expected": 80,
+        "actual": 0,
+        "false_positive": 0,
+        "false_negative": 80,
+        "exact_match": false
+      },
+      "optimized": {
+        "expected": 80,
+        "actual": 80,
+        "false_positive": 0,
+        "false_negative": 0,
+        "exact_match": true
+      }
+    },
+    "PORT_0_1023": {
+      "baseline": {
+        "expected": 0,
+        "actual": 1,
+        "false_positive": 1,
+        "false_negative": 0,
+        "exact_match": false
+      },
+      "optimized": {
+        "expected": 0,
+        "actual": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "exact_match": true
+      }
+    },
+    "PORT_1024_49151": {
+      "baseline": {
+        "expected": 102,
+        "actual": 101,
+        "false_positive": 0,
+        "false_negative": 1,
+        "exact_match": false
+      },
+      "optimized": {
+        "expected": 102,
+        "actual": 102,
+        "false_positive": 0,
+        "false_negative": 0,
+        "exact_match": true
+      }
+    },
+    "PORT_49152_65535": {
+      "baseline": {
+        "expected": 112,
+        "actual": 112,
+        "false_positive": 0,
+        "false_negative": 0,
+        "exact_match": true
+      },
+      "optimized": {
+        "expected": 112,
+        "actual": 112,
+        "false_positive": 0,
+        "false_negative": 0,
+        "exact_match": true
+      }
+    }
+  },
+  "status": "PASS"
+}

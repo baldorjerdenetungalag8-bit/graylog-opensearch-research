@@ -1,0 +1,1116 @@
+{
+  "seed": 20261203,
+  "repeat": 30,
+  "warmup": 5,
+  "request_cache": false,
+  "query_cache": "default, not cleared",
+  "groups": [
+    [
+      "A_mapping",
+      "pair1_event4624",
+      [
+        [
+          "A1",
+          "t05-win-base_1",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A1W1000BCBE4DF3W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 4624
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ],
+        [
+          "B1",
+          "t05-win-opt_2",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B1W1000ECEFB7BCW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4624"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair1_event4688",
+      [
+        [
+          "A1",
+          "t05-win-base_1",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A1W1000BCBE4DF3W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 4688
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1733
+        ],
+        [
+          "B1",
+          "t05-win-opt_2",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B1W1000ECEFB7BCW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4688"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1733
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair1_event4625",
+      [
+        [
+          "A1",
+          "t05-win-base_1",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A1W1000BCBE4DF3W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 4625
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ],
+        [
+          "B1",
+          "t05-win-opt_2",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B1W1000ECEFB7BCW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4625"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair1_event1100",
+      [
+        [
+          "A1",
+          "t05-win-base_1",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A1W1000BCBE4DF3W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 1100
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1
+        ],
+        [
+          "B1",
+          "t05-win-opt_2",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B1W1000ECEFB7BCW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "1100"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair2_event4624",
+      [
+        [
+          "A2",
+          "t05-win-base_2",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A2W100073672A9EW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 4624
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ],
+        [
+          "B2",
+          "t05-win-opt_3",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B2W10007F5325C0W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4624"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair2_event4688",
+      [
+        [
+          "A2",
+          "t05-win-base_2",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A2W100073672A9EW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 4688
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1733
+        ],
+        [
+          "B2",
+          "t05-win-opt_3",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B2W10007F5325C0W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4688"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1733
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair2_event4625",
+      [
+        [
+          "A2",
+          "t05-win-base_2",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A2W100073672A9EW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 4625
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ],
+        [
+          "B2",
+          "t05-win-opt_3",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B2W10007F5325C0W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4625"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair2_event1100",
+      [
+        [
+          "A2",
+          "t05-win-base_2",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A2W100073672A9EW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 1100
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1
+        ],
+        [
+          "B2",
+          "t05-win-opt_3",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B2W10007F5325C0W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "1100"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair3_event4624",
+      [
+        [
+          "A3",
+          "t05-win-base_3",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A3W100000FA600EW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 4624
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ],
+        [
+          "B3",
+          "t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4624"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair3_event4688",
+      [
+        [
+          "A3",
+          "t05-win-base_3",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A3W100000FA600EW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 4688
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1733
+        ],
+        [
+          "B3",
+          "t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4688"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1733
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair3_event4625",
+      [
+        [
+          "A3",
+          "t05-win-base_3",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A3W100000FA600EW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 4625
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ],
+        [
+          "B3",
+          "t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4625"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ]
+      ]
+    ],
+    [
+      "A_mapping",
+      "pair3_event1100",
+      [
+        [
+          "A3",
+          "t05-win-base_3",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05A3W100000FA600EW"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": 1100
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1
+        ],
+        [
+          "B3",
+          "t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "1100"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          1
+        ]
+      ]
+    ],
+    [
+      "B_text_vs_fields",
+      "linux_failed_password",
+      [
+        [
+          "text",
+          "t05-linux-opt_0",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05LINUXOPT4DC3D79B"
+                    }
+                  },
+                  {
+                    "match_phrase": {
+                      "message": "Failed password"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          214
+        ],
+        [
+          "fields",
+          "t05-linux-opt_0",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05LINUXOPT4DC3D79B"
+                    }
+                  },
+                  {
+                    "exists": {
+                      "field": "ssh_src_ip"
+                    }
+                  },
+                  {
+                    "exists": {
+                      "field": "ssh_src_port"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          214
+        ]
+      ]
+    ],
+    [
+      "C_index_scope",
+      "event4624",
+      [
+        [
+          "three_indices",
+          "t05-win-opt_2,t05-win-opt_3,t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4624"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ],
+        [
+          "one_index",
+          "t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4624"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ]
+      ]
+    ],
+    [
+      "C_time_range",
+      "event4624",
+      [
+        [
+          "no_time_filter",
+          "t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4624"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ],
+        [
+          "absolute_time",
+          "t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4624"
+                    }
+                  },
+                  {
+                    "range": {
+                      "timestamp": {
+                        "gte": 1796229922000,
+                        "lte": 1796229982000,
+                        "format": "epoch_millis"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ]
+      ]
+    ],
+    [
+      "C_index_scope",
+      "event4625",
+      [
+        [
+          "three_indices",
+          "t05-win-opt_2,t05-win-opt_3,t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4625"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ],
+        [
+          "one_index",
+          "t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4625"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ]
+      ]
+    ],
+    [
+      "C_time_range",
+      "event4625",
+      [
+        [
+          "no_time_filter",
+          "t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4625"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ],
+        [
+          "absolute_time",
+          "t05-win-opt_4",
+          {
+            "size": 0,
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4625"
+                    }
+                  },
+                  {
+                    "range": {
+                      "timestamp": {
+                        "gte": 1796229922000,
+                        "lte": 1796229982000,
+                        "format": "epoch_millis"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ]
+      ]
+    ],
+    [
+      "D_score_vs_filter",
+      "event4624",
+      [
+        [
+          "query_context",
+          "t05-win-opt_4",
+          {
+            "size": 10,
+            "_source": [
+              "win_event_id",
+              "message"
+            ],
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  }
+                ],
+                "must": [
+                  {
+                    "term": {
+                      "win_event_id": "4624"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ],
+        [
+          "filter_context",
+          "t05-win-opt_4",
+          {
+            "size": 10,
+            "_source": [
+              "win_event_id",
+              "message"
+            ],
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4624"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          17490
+        ]
+      ]
+    ],
+    [
+      "D_score_vs_filter",
+      "event4625",
+      [
+        [
+          "query_context",
+          "t05-win-opt_4",
+          {
+            "size": 10,
+            "_source": [
+              "win_event_id",
+              "message"
+            ],
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  }
+                ],
+                "must": [
+                  {
+                    "term": {
+                      "win_event_id": "4625"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ],
+        [
+          "filter_context",
+          "t05-win-opt_4",
+          {
+            "size": 10,
+            "_source": [
+              "win_event_id",
+              "message"
+            ],
+            "track_total_hits": true,
+            "query": {
+              "bool": {
+                "filter": [
+                  {
+                    "match_phrase": {
+                      "message": "T05B3W1000B1528936W"
+                    }
+                  },
+                  {
+                    "term": {
+                      "win_event_id": "4625"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          160
+        ]
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,13 @@
+﻿case,os,unit,expected_event,source_failure,indexed_failure,source_control,indexed_control,record_id_match,input_validity,wrong_definition,event_count,detected,classification,detection_latency_s
+LA1,L,bkk-t08-svc-4e4d1a8e-la1,False,0,0,1,1,,True,False,0,False,TN,
+LA2,L,bkk-t08-svc-4e4d1a8e-la2,False,0,0,1,1,,True,False,0,False,TN,
+LA3,L,bkk-t08-svc-4e4d1a8e-la3,False,0,0,1,1,,True,False,0,False,TN,
+LB1,L,bkk-t08-svc-4e4d1a8e-lb1,True,1,1,0,0,,True,False,5,True,TP,10.861145
+LB2,L,bkk-t08-svc-4e4d1a8e-lb2,True,1,1,0,0,,True,False,5,True,TP,9.370512
+LB3,L,bkk-t08-svc-4e4d1a8e-lb3,True,1,1,0,0,,True,False,5,True,TP,7.969939
+WA1,W,bkk-t08-svc-4e4d1a8e-wa1,False,0,0,1,0,False,False,False,0,False,INVALID,
+WA2,W,bkk-t08-svc-4e4d1a8e-wa2,False,0,0,1,0,False,False,False,0,False,INVALID,
+WA3,W,bkk-t08-svc-4e4d1a8e-wa3,False,0,0,1,0,False,False,False,0,False,INVALID,
+WB1,W,bkk-t08-svc-4e4d1a8e-wb1,True,1,1,1,0,False,False,False,5,True,INVALID,
+WB2,W,bkk-t08-svc-4e4d1a8e-wb2,True,1,1,1,0,False,False,False,5,True,INVALID,
+WB3,W,bkk-t08-svc-4e4d1a8e-wb3,True,1,1,1,0,False,False,False,5,True,INVALID,

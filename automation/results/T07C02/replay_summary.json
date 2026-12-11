@@ -1,0 +1,11 @@
+{
+  "L": {
+    "generated": 18000,
+    "actual_rate": 100.0,
+    "duration_s": 180.0,
+    "wrapper_start": "2026-12-08T20:36:58.155731+00:00",
+    "wrapper_end": "2026-12-08T20:39:58.269691+00:00",
+    "rate_pass": true,
+    "exit_code": 0
+  }
+}

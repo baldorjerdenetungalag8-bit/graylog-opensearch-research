@@ -1,0 +1,4 @@
+phase,generated,unique,missing,duplicates,peak_journal,final_journal,index_growth_mib,graylog_cpu_avg_pct,graylog_cpu_peak_pct,graylog_ram_avg_mib,opensearch_cpu_avg_pct,opensearch_cpu_peak_pct,opensearch_ram_avg_mib,mongodb_cpu_avg_pct,mongodb_cpu_peak_pct,mongodb_ram_avg_mib
+T07A01,60000,60000,0,0,337,0,25.932,57.677,139.26,2449.869,16.067,122.13,3539.695,3.659,6.38,188.515
+T07A02,60000,60000,0,0,402,0,16.883,66.507,164.0,2436.642,24.104,117.15,3547.051,3.34,6.93,188.422
+T07A03,60000,60000,0,0,330,0,15.75,62.118,146.77,2443.981,16.294,42.19,3551.317,3.455,7.58,188.622

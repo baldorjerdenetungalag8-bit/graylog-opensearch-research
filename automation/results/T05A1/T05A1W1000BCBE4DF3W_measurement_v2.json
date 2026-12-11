@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "timestamp": "2026-12-03T00:12:04.475309+08:00",
+    "run_id": "T05A1W1000BCBE4DF3W",
+    "index": "t05-win-base_1",
+    "expected": 60000,
+    "indexed": 60000,
+    "retrieved": 60000,
+    "unique": 60000,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpected": 0,
+    "invalid": 0,
+    "completeness_pct": 100.0,
+    "search_pages": 12,
+    "first_page_took_ms": 243,
+    "total_pages_took_ms": 2561,
+    "client_retrieval_ms": 5811.57,
+    "status": "PASS"
+  },
+  "missing_sequences": [],
+  "unexpected_sequences": [],
+  "duplicate_sequences": {},
+  "page_took_ms": [
+    243,
+    234,
+    242,
+    267,
+    279,
+    278,
+    161,
+    186,
+    174,
+    160,
+    175,
+    162
+  ]
+}

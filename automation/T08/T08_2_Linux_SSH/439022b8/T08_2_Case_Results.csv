@@ -1,0 +1,13 @@
+﻿case,username,expected_failed,expected_normal,expected_event,indexed_failed,indexed_normal,field_validation,input_validity,event_count,detected,classification,detection_latency_s
+A1,t08bkk439022b8a1,0,3,False,0,3,True,True,0,False,TN,
+A2,t08bkk439022b8a2,0,3,False,0,3,True,True,0,False,TN,
+A3,t08bkk439022b8a3,0,3,False,0,3,True,True,0,False,TN,
+B1,t08bkk439022b8b1,2,0,False,2,0,False,False,0,False,INVALID,
+B2,t08bkk439022b8b2,2,0,False,2,0,False,False,0,False,INVALID,
+B3,t08bkk439022b8b3,2,0,False,2,0,False,False,0,False,INVALID,
+C1,t08bkk439022b8c1,3,0,True,3,0,False,False,0,False,INVALID,
+C2,t08bkk439022b8c2,3,0,True,3,0,False,False,0,False,INVALID,
+C3,t08bkk439022b8c3,3,0,True,3,0,False,False,0,False,INVALID,
+D1,t08bkk439022b8d1,4,0,True,4,0,False,False,0,False,INVALID,
+D2,t08bkk439022b8d2,4,0,True,4,0,False,False,0,False,INVALID,
+D3,t08bkk439022b8d3,4,0,True,4,0,False,False,0,False,INVALID,

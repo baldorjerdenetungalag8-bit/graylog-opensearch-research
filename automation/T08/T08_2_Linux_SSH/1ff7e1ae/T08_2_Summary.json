@@ -1,0 +1,23 @@
+{
+  "run_id": "1ff7e1ae",
+  "experiment_validity": "PASS",
+  "generated": 36,
+  "indexed": 36,
+  "cases": 12,
+  "confusion_matrix": {
+    "TP": 6,
+    "TN": 6,
+    "FP": 0,
+    "FN": 0,
+    "INVALID": 0
+  },
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "latency_mean_s": 32.044,
+  "latency_median_s": 31.917046499999998,
+  "latency_min_s": 4.963704,
+  "latency_max_s": 59.37814,
+  "notification_delivery_tested": false
+}

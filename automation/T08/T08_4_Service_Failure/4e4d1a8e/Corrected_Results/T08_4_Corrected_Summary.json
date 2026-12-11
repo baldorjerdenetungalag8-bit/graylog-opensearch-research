@@ -1,0 +1,72 @@
+{
+  "run_id": "4e4d1a8e",
+  "experiment_validity": "PASS",
+  "cases": 12,
+  "confusion_matrix": {
+    "TP": 6,
+    "TN": 6,
+    "FP": 0,
+    "FN": 0,
+    "INVALID": 0
+  },
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "event_count": 30,
+  "latency_mean_s": 7.400497666666666,
+  "latency_median_s": 6.769799,
+  "latency_min_s": 5.23774,
+  "latency_max_s": 10.861145,
+  "linux": {
+    "experiment_validity": "PASS",
+    "cases": 6,
+    "confusion_matrix": {
+      "TP": 3,
+      "TN": 3,
+      "FP": 0,
+      "FN": 0,
+      "INVALID": 0
+    },
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "event_count": 15,
+    "latency_mean_s": 9.400532,
+    "latency_median_s": 9.370512,
+    "latency_min_s": 7.969939,
+    "latency_max_s": 10.861145
+  },
+  "windows": {
+    "experiment_validity": "PASS",
+    "cases": 6,
+    "confusion_matrix": {
+      "TP": 3,
+      "TN": 3,
+      "FP": 0,
+      "FN": 0,
+      "INVALID": 0
+    },
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "event_count": 15,
+    "latency_mean_s": 5.400463333333333,
+    "latency_median_s": 5.393991,
+    "latency_min_s": 5.23774,
+    "latency_max_s": 5.569659
+  },
+  "original_validity": "REVIEW_REQUIRED",
+  "reprocessed": true,
+  "new_logs_generated": 0,
+  "original_events_preserved": true,
+  "unmatched_events": 0,
+  "windows_source_records": 9,
+  "notification_delivery_tested": false,
+  "correction_reason": "Truncated message field excluded EventID 7045",
+  "recovery_method": "RecordNumber, EventID, ServiceName and timestamp",
+  "recovery_limitation": "Retrospective index lookup; processing timestamps precede final original poll, but original search visibility of recovered records was not measured.",
+  "reprocessed_at_utc": "2026-12-09T18:02:05.969470+00:00"
+}

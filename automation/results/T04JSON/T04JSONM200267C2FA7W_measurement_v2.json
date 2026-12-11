@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "timestamp": "2026-12-01T05:24:30.538837+08:00",
+    "run_id": "T04JSONM200267C2FA7W",
+    "index": "windows-server-index-set_0",
+    "expected": 6000,
+    "indexed": 6000,
+    "retrieved": 6000,
+    "unique": 6000,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpected": 0,
+    "invalid": 0,
+    "completeness_pct": 100.0,
+    "search_pages": 2,
+    "first_page_took_ms": 214,
+    "total_pages_took_ms": 260,
+    "client_retrieval_ms": 712.42,
+    "status": "PASS"
+  },
+  "missing_sequences": [],
+  "unexpected_sequences": [],
+  "duplicate_sequences": {},
+  "page_took_ms": [
+    214,
+    46
+  ]
+}

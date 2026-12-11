@@ -1,0 +1,13 @@
+﻿case,username,expected_failed,expected_event,source_records,indexed,record_id_match,source_record_ids,indexed_record_ids,event_count,detected,classification,detection_latency_s
+A1,t08winbkk8aee585fa1,0,False,0,0,True,[],[],0,False,TN,
+A2,t08winbkk8aee585fa2,0,False,0,0,True,[],[],0,False,TN,
+A3,t08winbkk8aee585fa3,0,False,0,0,True,[],[],0,False,TN,
+B1,t08winbkk8aee585fb1,2,False,2,2,True,"[14385, 14384]","[14385, 14384]",0,False,TN,
+B2,t08winbkk8aee585fb2,2,False,2,2,True,"[14389, 14386]","[14386, 14389]",0,False,TN,
+B3,t08winbkk8aee585fb3,2,False,2,2,True,"[14400, 14399]","[14400, 14399]",0,False,TN,
+C1,t08winbkk8aee585fc1,3,True,3,3,True,"[14407, 14402, 14401]","[14401, 14402, 14407]",4,True,TP,59.278098
+C2,t08winbkk8aee585fc2,3,True,3,3,True,"[14410, 14409, 14408]","[14408, 14409, 14410]",5,True,TP,58.509144
+C3,t08winbkk8aee585fc3,3,True,3,3,True,"[14413, 14412, 14411]","[14411, 14412, 14413]",5,True,TP,57.731453
+D1,t08winbkk8aee585fd1,4,True,4,4,True,"[14417, 14416, 14415, 14414]","[14415, 14416, 14417, 14414]",5,True,TP,56.961875
+D2,t08winbkk8aee585fd2,4,True,4,4,True,"[14421, 14420, 14419, 14418]","[14418, 14419, 14420, 14421]",5,True,TP,55.926771
+D3,t08winbkk8aee585fd3,4,True,4,4,True,"[14425, 14424, 14423, 14422]","[14422, 14423, 14424, 14425]",5,True,TP,54.897781

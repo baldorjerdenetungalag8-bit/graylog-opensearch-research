@@ -1,0 +1,24 @@
+{
+  "L": {
+    "generated": 18000,
+    "actual_rate": 100.0,
+    "duration_s": 180.0,
+    "wrapper_start": "2026-12-08T21:28:06.738462+00:00",
+    "wrapper_end": "2026-12-08T21:31:06.890240+00:00",
+    "rate_pass": true,
+    "outage": {
+      "target": "10.20.20.10:5140",
+      "method": "REJECT tcp-reset",
+      "tag": "BKK_T07_OUTAGE_55d01b16",
+      "replay_start_utc": "2026-12-08T21:28:06.738440+00:00",
+      "blocked_utc": "2026-12-08T21:29:06.781727+00:00",
+      "block_offset_s": 60.04328720108606,
+      "rejected_packets": 3,
+      "rejected_bytes": 386,
+      "restored_utc": "2026-12-08T21:30:06.816527+00:00",
+      "outage_seconds": 60.03486084297765,
+      "rule_removed": true
+    },
+    "exit_code": 0
+  }
+}

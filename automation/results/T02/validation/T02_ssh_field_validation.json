@@ -1,0 +1,14 @@
+{
+  "index": "graylog_6",
+  "run_id": "T02M20003AD7DCD8L",
+  "expected": 18666,
+  "checked": 18666,
+  "complete": 18654,
+  "incomplete": 12,
+  "correct": 18654,
+  "incorrect": 0,
+  "reference_unmatched": 0,
+  "field_mismatches": {},
+  "complete_field_accuracy_pct": 100.0,
+  "overall_correct_pct": 99.9357
+}

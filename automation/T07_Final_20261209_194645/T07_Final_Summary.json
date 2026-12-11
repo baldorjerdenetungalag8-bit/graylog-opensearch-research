@@ -1,0 +1,115 @@
+{
+  "totals": {
+    "valid_runs": 24,
+    "generated": 2304000,
+    "indexed": 2277048,
+    "missing": 26952,
+    "duplicates": 0
+  },
+  "groups": [
+    {
+      "condition": "A",
+      "description": "M200",
+      "repetitions": 3,
+      "generated": 180000,
+      "indexed": 180000,
+      "missing": 0,
+      "duplicates": 0,
+      "completeness_pct": 100.0,
+      "loss_pct": 0.0,
+      "loss_std_pct": 0.0,
+      "journal_peak_mean": 356.3333333333333
+    },
+    {
+      "condition": "B",
+      "description": "M2000",
+      "repetitions": 3,
+      "generated": 1800000,
+      "indexed": 1800000,
+      "missing": 0,
+      "duplicates": 0,
+      "completeness_pct": 100.0,
+      "loss_pct": 0.0,
+      "loss_std_pct": 0.0,
+      "journal_peak_mean": 1332.3333333333333
+    },
+    {
+      "condition": "C",
+      "description": "Linux control",
+      "repetitions": 3,
+      "generated": 54000,
+      "indexed": 54000,
+      "missing": 0,
+      "duplicates": 0,
+      "completeness_pct": 100.0,
+      "loss_pct": 0.0,
+      "loss_std_pct": 0.0,
+      "journal_peak_mean": 133
+    },
+    {
+      "condition": "D",
+      "description": "Linux original",
+      "repetitions": 3,
+      "generated": 54000,
+      "indexed": 27056,
+      "missing": 26944,
+      "duplicates": 0,
+      "completeness_pct": 50.10370370370371,
+      "loss_pct": 49.89629629629629,
+      "loss_std_pct": 0.15578686505961856,
+      "journal_peak_mean": 168.66666666666666
+    },
+    {
+      "condition": "E",
+      "description": "Linux queue + retry",
+      "repetitions": 3,
+      "generated": 54000,
+      "indexed": 53997,
+      "missing": 3,
+      "duplicates": 0,
+      "completeness_pct": 99.99444444444444,
+      "loss_pct": 0.005555555555555556,
+      "loss_std_pct": 0.0,
+      "journal_peak_mean": 1917.3333333333333
+    },
+    {
+      "condition": "F",
+      "description": "Linux resend",
+      "repetitions": 3,
+      "generated": 54000,
+      "indexed": 53998,
+      "missing": 2,
+      "duplicates": 0,
+      "completeness_pct": 99.9962962962963,
+      "loss_pct": 0.003703703703703704,
+      "loss_std_pct": 0.003207501495497921,
+      "journal_peak_mean": 162
+    },
+    {
+      "condition": "G",
+      "description": "Windows control",
+      "repetitions": 3,
+      "generated": 54000,
+      "indexed": 54000,
+      "missing": 0,
+      "duplicates": 0,
+      "completeness_pct": 100.0,
+      "loss_pct": 0.0,
+      "loss_std_pct": 0.0,
+      "journal_peak_mean": 244.33333333333334
+    },
+    {
+      "condition": "H",
+      "description": "Windows outage",
+      "repetitions": 3,
+      "generated": 54000,
+      "indexed": 53997,
+      "missing": 3,
+      "duplicates": 0,
+      "completeness_pct": 99.99444444444444,
+      "loss_pct": 0.005555555555555556,
+      "loss_std_pct": 0.0,
+      "journal_peak_mean": 712.3333333333334
+    }
+  ]
+}

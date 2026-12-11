@@ -1,0 +1,1 @@
+Recovered verbatim from the script creation blocks in BKK_turshiltiin_tailan(2).docx. Python syntax parsed successfully. Not executed; later deployed variants (auto/split) have not been verified. No source code was invented.

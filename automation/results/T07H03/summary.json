@@ -1,0 +1,96 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "config": {
+    "phase": "T07H03",
+    "run_id": "T07H03W1000B502871",
+    "rate_each": 100,
+    "count_each": 18000,
+    "load_seconds": 180,
+    "monitor_seconds": 390,
+    "interval_seconds": 5,
+    "index": [
+      "linux-server-index-set_0",
+      "windows-server-index-set_0"
+    ],
+    "rate_tolerance_pct": 5,
+    "max_wrapper_start_skew_s": 5,
+    "min_post_replay_monitor_s": 30,
+    "remote_dir": "/home/graylog-server/BKK_Experiments/T07/results/T07H03W1000B502871"
+  },
+  "replay": {
+    "W": {
+      "generated": 18000,
+      "actual_rate": 100.0,
+      "duration_s": 180.005392,
+      "wrapper_start": "2026-12-09T11:30:38.214728+00:00",
+      "wrapper_end": "2026-12-09T11:33:39.547929+00:00",
+      "rate_pass": true,
+      "outage": {
+        "target": "10.20.20.10:12201",
+        "method": "Windows outbound block",
+        "rule_name": "BKK_T07_H_T07H03W1000B502871W",
+        "probe_before": true,
+        "probe_during": false,
+        "probe_after": true,
+        "nxlog_pid_before": 4192,
+        "blocked_utc": "2026-12-09T11:31:38.6878620Z",
+        "block_offset_s": 60.4737356,
+        "restored_utc": "2026-12-09T11:32:38.9986709Z",
+        "outage_seconds": 60.3165161,
+        "replay_exit_code": 0,
+        "restore_command_lead_s": 1.5,
+        "rule_removed": true,
+        "nxlog_pid_after": 4192,
+        "nxlog_state_after": "Running"
+      },
+      "exit_code": 0
+    }
+  },
+  "monitoring": {
+    "samples": 79,
+    "wrapper_start_skew_s": 0.0,
+    "pre_replay_s": 19.918348,
+    "post_replay_s": 188.822943,
+    "peak_journal": 202,
+    "final_journal": 0,
+    "index_failure_delta": 0,
+    "output_failure_delta": 0
+  },
+  "validation": {
+    "W": {
+      "measurement": {
+        "timestamp": "2026-12-09T19:36:56.280193+08:00",
+        "run_id": "T07H03W1000B502871W",
+        "index": "*",
+        "expected": 18000,
+        "indexed": 17999,
+        "retrieved": 17999,
+        "unique": 17999,
+        "missing": 1,
+        "duplicates": 0,
+        "unexpected": 0,
+        "invalid": 0,
+        "completeness_pct": 99.9944,
+        "search_pages": 4,
+        "first_page_took_ms": 1137,
+        "total_pages_took_ms": 1821,
+        "client_retrieval_ms": 2908.37,
+        "status": "FAIL"
+      },
+      "distribution": [
+        {
+          "key": "windows-server-index-set_0",
+          "doc_count": 17999
+        }
+      ],
+      "pass": false,
+      "recovery": {
+        "outage_seconds": 60.3165161,
+        "full_run_visible_after_restore_s": null,
+        "missing": 1,
+        "duplicates": 0
+      }
+    }
+  },
+  "errors": []
+}

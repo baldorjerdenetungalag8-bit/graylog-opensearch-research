@@ -1,0 +1,94 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "config": {
+    "phase": "T07D02",
+    "run_id": "T07D02L10098C1FB9B",
+    "rate_each": 100,
+    "count_each": 18000,
+    "load_seconds": 180,
+    "monitor_seconds": 390,
+    "interval_seconds": 5,
+    "index": [
+      "linux-server-index-set_0",
+      "windows-server-index-set_0"
+    ],
+    "rate_tolerance_pct": 5,
+    "max_wrapper_start_skew_s": 5,
+    "min_post_replay_monitor_s": 30,
+    "remote_dir": "/home/graylog-server/BKK_Experiments/T07/results/T07D02L10098C1FB9B"
+  },
+  "replay": {
+    "L": {
+      "generated": 18000,
+      "actual_rate": 100.0,
+      "duration_s": 180.0,
+      "wrapper_start": "2026-12-08T21:09:57.007037+00:00",
+      "wrapper_end": "2026-12-08T21:12:57.165273+00:00",
+      "rate_pass": true,
+      "outage": {
+        "target": "10.20.20.10:5140",
+        "method": "REJECT tcp-reset",
+        "tag": "BKK_T07_OUTAGE_263bc0ab",
+        "replay_start_utc": "2026-12-08T21:09:57.007015+00:00",
+        "blocked_utc": "2026-12-08T21:10:57.050684+00:00",
+        "block_offset_s": 60.04367365001235,
+        "rejected_packets": 6,
+        "rejected_bytes": 566,
+        "restored_utc": "2026-12-08T21:11:57.096185+00:00",
+        "outage_seconds": 60.04560541000683,
+        "rule_removed": true
+      },
+      "exit_code": 0
+    }
+  },
+  "monitoring": {
+    "samples": 79,
+    "wrapper_start_skew_s": 0.0,
+    "pre_replay_s": 11.505194,
+    "post_replay_s": 198.405651,
+    "peak_journal": 186,
+    "final_journal": 0,
+    "index_failure_delta": 0,
+    "output_failure_delta": 0
+  },
+  "validation": {
+    "L": {
+      "measurement": {
+        "timestamp": "2026-12-09T05:16:21.698887+08:00",
+        "run_id": "T07D02L10098C1FB9BL",
+        "index": "*",
+        "expected": 18000,
+        "indexed": 9004,
+        "retrieved": 9004,
+        "unique": 9004,
+        "missing": 8996,
+        "duplicates": 0,
+        "unexpected": 0,
+        "invalid": 0,
+        "completeness_pct": 50.0222,
+        "search_pages": 2,
+        "first_page_took_ms": 987,
+        "total_pages_took_ms": 1133,
+        "client_retrieval_ms": 1735.14,
+        "status": "FAIL"
+      },
+      "distribution": [
+        {
+          "key": "linux-server-index-set_0",
+          "doc_count": 9004
+        }
+      ],
+      "pass": false,
+      "recovery": {
+        "outage_seconds": 60.04560541000683,
+        "rejected_packets": 6,
+        "rule_removed": true,
+        "visibility_poll_samples": 56,
+        "full_run_visible_after_restore_s": null,
+        "missing": 8996,
+        "duplicates": 0
+      }
+    }
+  },
+  "errors": []
+}

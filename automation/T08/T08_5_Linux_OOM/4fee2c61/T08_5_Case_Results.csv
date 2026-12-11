@@ -1,0 +1,13 @@
+﻿case,unit,requested_mib,memory_max_mib,expected_event,exit_code,service_result,source_oom,indexed_oom,source_control,indexed_control,source_kernel_memcg,indexed_kernel_memcg,kernel_index_match,input_validity,event_count,detected,classification,detection_latency_s
+A1,bkk-t08-oom-test-4fee2c61-a1,16,64,False,0,success,0,0,1,1,0,0,True,True,0,False,TN,
+A2,bkk-t08-oom-test-4fee2c61-a2,16,64,False,0,success,0,0,1,1,0,0,True,True,0,False,TN,
+A3,bkk-t08-oom-test-4fee2c61-a3,16,64,False,0,success,0,0,1,1,0,0,True,True,0,False,TN,
+B1,bkk-t08-oom-test-4fee2c61-b1,32,64,False,0,success,0,0,1,1,0,0,True,True,0,False,TN,
+B2,bkk-t08-oom-test-4fee2c61-b2,32,64,False,0,success,0,0,1,1,0,0,True,True,0,False,TN,
+B3,bkk-t08-oom-test-4fee2c61-b3,32,64,False,0,success,0,0,1,1,0,0,True,True,0,False,TN,
+C1,bkk-t08-oom-test-4fee2c61-c1,128,64,True,1,oom-kill,1,1,0,0,1,1,True,True,5,True,TP,58.837712
+C2,bkk-t08-oom-test-4fee2c61-c2,128,64,True,1,oom-kill,1,1,0,0,1,1,True,True,5,True,TP,55.757706
+C3,bkk-t08-oom-test-4fee2c61-c3,128,64,True,1,oom-kill,1,1,0,0,1,1,True,True,5,True,TP,52.393889
+D1,bkk-t08-oom-test-4fee2c61-d1,256,64,True,1,oom-kill,1,1,0,0,1,1,True,True,5,True,TP,49.274698
+D2,bkk-t08-oom-test-4fee2c61-d2,256,64,True,1,oom-kill,1,1,0,0,1,1,True,True,5,True,TP,46.106105
+D3,bkk-t08-oom-test-4fee2c61-d3,256,64,True,1,oom-kill,1,1,0,0,1,1,True,True,5,True,TP,43.019921

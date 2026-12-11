@@ -1,0 +1,65 @@
+{
+  "run_id": "4e4d1a8e",
+  "experiment_validity": "REVIEW_REQUIRED",
+  "cases": 12,
+  "confusion_matrix": {
+    "TP": 3,
+    "TN": 3,
+    "FP": 0,
+    "FN": 0,
+    "INVALID": 6
+  },
+  "accuracy": null,
+  "precision": null,
+  "recall": null,
+  "f1_score": null,
+  "event_count": 30,
+  "latency_mean_s": null,
+  "latency_median_s": null,
+  "latency_min_s": null,
+  "latency_max_s": null,
+  "linux": {
+    "experiment_validity": "PASS",
+    "cases": 6,
+    "confusion_matrix": {
+      "TP": 3,
+      "TN": 3,
+      "FP": 0,
+      "FN": 0,
+      "INVALID": 0
+    },
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "event_count": 15,
+    "latency_mean_s": 9.400532,
+    "latency_median_s": 9.370512,
+    "latency_min_s": 7.969939,
+    "latency_max_s": 10.861145
+  },
+  "windows": {
+    "experiment_validity": "REVIEW_REQUIRED",
+    "cases": 6,
+    "confusion_matrix": {
+      "TP": 0,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "INVALID": 6
+    },
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1_score": null,
+    "event_count": 15,
+    "latency_mean_s": null,
+    "latency_median_s": null,
+    "latency_min_s": null,
+    "latency_max_s": null
+  },
+  "unmatched_events": 0,
+  "notification_delivery_tested": false,
+  "latency_reference": "source journal realtime timestamp or Windows System TimeCreated to first Graylog event timestamp_processing",
+  "windows_negative": "service registered but not started"
+}

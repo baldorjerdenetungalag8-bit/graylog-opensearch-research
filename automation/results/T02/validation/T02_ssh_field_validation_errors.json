@@ -1,0 +1,170 @@
+[
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[30772]: Failed password for invalid user  0101 from 5.188.10.182 port 48170 ssh2 run_id=T02M20003AD7DCD8L seq=10202 dataset=SSH.log original_host=LabSZ original_time=Dec 10 12:23:48 sent_ns=1796050751684013488"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[24361]: Failed password for invalid user  0101 from 5.188.10.180 port 36279 ssh2 run_id=T02M20003AD7DCD8L seq=189 dataset=SSH.log original_host=LabSZ original_time=Dec 10 08:24:35 sent_ns=1796050741671016462"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[23247]: Failed password for invalid user  0101 from 5.188.10.180 port 45113 ssh2 run_id=T02M20003AD7DCD8L seq=43719 dataset=SSH.log original_host=LabSZ original_time=Dec 11 13:26:12 sent_ns=1796050785201035513"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[23346]: Failed password for invalid user  0101 from 5.188.10.182 port 47138 ssh2 run_id=T02M20003AD7DCD8L seq=43879 dataset=SSH.log original_host=LabSZ original_time=Dec 11 14:30:14 sent_ns=1796050785361022527"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[24741]: Failed password for invalid user  0101 from 5.188.10.182 port 48522 ssh2 run_id=T02M20003AD7DCD8L seq=46182 dataset=SSH.log original_host=LabSZ original_time=Dec 11 17:51:25 sent_ns=1796050787664023274"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[21836]: Failed password for invalid user  0101 from 5.188.10.156 port 36163 ssh2 run_id=T02M20003AD7DCD8L seq=42182 dataset=SSH.log original_host=LabSZ original_time=Dec 11 05:58:02 sent_ns=1796050783664012856"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[20182]: Failed password for invalid user  0101 from 5.188.10.180 port 38380 ssh2 run_id=T02M20003AD7DCD8L seq=39509 dataset=SSH.log original_host=LabSZ original_time=Dec 11 00:29:46 sent_ns=1796050780991074354"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[20489]: Failed password for invalid user  0101 from 5.188.10.180 port 39693 ssh2 run_id=T02M20003AD7DCD8L seq=39778 dataset=SSH.log original_host=LabSZ original_time=Dec 11 03:03:37 sent_ns=1796050781260071608"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[20576]: Failed password for invalid user  0101 from 5.188.10.182 port 49026 ssh2 run_id=T02M20003AD7DCD8L seq=39934 dataset=SSH.log original_host=LabSZ original_time=Dec 11 04:02:15 sent_ns=1796050781416013483"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[16840]: Failed password for invalid user  0101 from 5.188.10.156 port 51726 ssh2 run_id=T02M20003AD7DCD8L seq=35387 dataset=SSH.log original_host=LabSZ original_time=Dec 10 16:43:25 sent_ns=1796050776869013319"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[19936]: Failed password for invalid user  0101 from 5.188.10.182 port 49291 ssh2 run_id=T02M20003AD7DCD8L seq=39185 dataset=SSH.log original_host=LabSZ original_time=Dec 10 21:10:23 sent_ns=1796050780667058861"
+    }
+  },
+  {
+    "reason": "missing_fields",
+    "fields": [
+      "ssh_hostname",
+      "ssh_pid",
+      "ssh_username",
+      "ssh_src_ip",
+      "ssh_src_port",
+      "ssh_protocol"
+    ],
+    "source": {
+      "message": "linux-server sshd[31179]: Failed password for invalid user  0101 from 5.188.10.156 port 52060 ssh2 run_id=T02M20003AD7DCD8L seq=55729 dataset=SSH.log original_host=LabSZ original_time=Dec 11 19:39:20 sent_ns=1796050797211009502"
+    }
+  }
+]

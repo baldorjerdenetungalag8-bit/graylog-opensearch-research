@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "config": {
+    "phase": "T07B02",
+    "run_id": "T07B02M200042CCC81F",
+    "rate_each": 1000,
+    "count_each": 300000,
+    "load_seconds": 300,
+    "monitor_seconds": 390,
+    "interval_seconds": 5,
+    "index": [
+      "linux-server-index-set_0",
+      "windows-server-index-set_0"
+    ],
+    "rate_tolerance_pct": 5,
+    "max_wrapper_start_skew_s": 5,
+    "min_post_replay_monitor_s": 30,
+    "remote_dir": "/home/graylog-server/BKK_Experiments/T07/results/T07B02M200042CCC81F"
+  },
+  "replay": {
+    "L": {
+      "generated": 300000,
+      "actual_rate": 1000.0,
+      "duration_s": 300.0,
+      "wrapper_start": "2026-12-08T20:03:28.513928+00:00",
+      "wrapper_end": "2026-12-08T20:08:28.621060+00:00",
+      "rate_pass": true,
+      "exit_code": 0
+    },
+    "W": {
+      "generated": 300000,
+      "actual_rate": 999.87,
+      "duration_s": 300.0382773,
+      "wrapper_start": "2026-12-08T20:03:29.434513+00:00",
+      "wrapper_end": "2026-12-08T20:08:29.937367+00:00",
+      "rate_pass": true,
+      "exit_code": 0
+    }
+  },
+  "monitoring": {
+    "samples": 79,
+    "wrapper_start_skew_s": 0.920585,
+    "pre_replay_s": 11.080137,
+    "post_replay_s": 77.562434,
+    "peak_journal": 1050,
+    "final_journal": 0,
+    "index_failure_delta": 0,
+    "output_failure_delta": 0
+  },
+  "validation": {
+    "L": {
+      "measurement": {
+        "timestamp": "2026-12-09T04:10:36.946727+08:00",
+        "run_id": "T07B02M200042CCC81FL",
+        "index": "*",
+        "expected": 300000,
+        "indexed": 300000,
+        "retrieved": 300000,
+        "unique": 300000,
+        "missing": 0,
+        "duplicates": 0,
+        "unexpected": 0,
+        "invalid": 0,
+        "completeness_pct": 100.0,
+        "search_pages": 60,
+        "first_page_took_ms": 1291,
+        "total_pages_took_ms": 12813,
+        "client_retrieval_ms": 29705.24,
+        "status": "PASS"
+      },
+      "distribution": [
+        {
+          "key": "linux-server-index-set_0",
+          "doc_count": 300000
+        }
+      ],
+      "pass": true
+    },
+    "W": {
+      "measurement": {
+        "timestamp": "2026-12-09T04:11:09.586184+08:00",
+        "run_id": "T07B02M200042CCC81FW",
+        "index": "*",
+        "expected": 300000,
+        "indexed": 300000,
+        "retrieved": 300000,
+        "unique": 300000,
+        "missing": 0,
+        "duplicates": 0,
+        "unexpected": 0,
+        "invalid": 0,
+        "completeness_pct": 100.0,
+        "search_pages": 60,
+        "first_page_took_ms": 413,
+        "total_pages_took_ms": 11062,
+        "client_retrieval_ms": 25918.98,
+        "status": "PASS"
+      },
+      "distribution": [
+        {
+          "key": "windows-server-index-set_0",
+          "doc_count": 300000
+        }
+      ],
+      "pass": true
+    }
+  },
+  "errors": []
+}

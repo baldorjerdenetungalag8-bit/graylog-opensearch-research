@@ -1,0 +1,29 @@
+{
+  "W": {
+    "generated": 18000,
+    "actual_rate": 100.0,
+    "duration_s": 180.005392,
+    "wrapper_start": "2026-12-09T11:30:38.214728+00:00",
+    "wrapper_end": "2026-12-09T11:33:39.547929+00:00",
+    "rate_pass": true,
+    "outage": {
+      "target": "10.20.20.10:12201",
+      "method": "Windows outbound block",
+      "rule_name": "BKK_T07_H_T07H03W1000B502871W",
+      "probe_before": true,
+      "probe_during": false,
+      "probe_after": true,
+      "nxlog_pid_before": 4192,
+      "blocked_utc": "2026-12-09T11:31:38.6878620Z",
+      "block_offset_s": 60.4737356,
+      "restored_utc": "2026-12-09T11:32:38.9986709Z",
+      "outage_seconds": 60.3165161,
+      "replay_exit_code": 0,
+      "restore_command_lead_s": 1.5,
+      "rule_removed": true,
+      "nxlog_pid_after": 4192,
+      "nxlog_state_after": "Running"
+    },
+    "exit_code": 0
+  }
+}

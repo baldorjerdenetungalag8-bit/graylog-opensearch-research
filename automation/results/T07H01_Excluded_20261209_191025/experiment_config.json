@@ -1,0 +1,17 @@
+{
+  "phase": "T07H01",
+  "run_id": "T07H01W1005DF2C9E9",
+  "rate_each": 100,
+  "count_each": 18000,
+  "load_seconds": 180,
+  "monitor_seconds": 390,
+  "interval_seconds": 5,
+  "index": [
+    "linux-server-index-set_0",
+    "windows-server-index-set_0"
+  ],
+  "rate_tolerance_pct": 5,
+  "max_wrapper_start_skew_s": 5,
+  "min_post_replay_monitor_s": 30,
+  "remote_dir": "/home/graylog-server/BKK_Experiments/T07/results/T07H01W1005DF2C9E9"
+}

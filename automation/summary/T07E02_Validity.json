@@ -1,0 +1,31 @@
+{
+  "phase": "T07E02",
+  "experiment_validity": "PASS",
+  "delivery_reliability": "FAIL",
+  "generated": 18000,
+  "indexed": 17999,
+  "missing": 1,
+  "duplicates": 0,
+  "completeness_pct": 99.9944,
+  "loss_pct": 0.0056,
+  "checks": {
+    "summary_available": true,
+    "no_execution_errors": true,
+    "generated_count": true,
+    "replay_exit": true,
+    "rate": true,
+    "duration": true,
+    "outage_start": true,
+    "outage_duration": true,
+    "traffic_rejected": true,
+    "firewall_restored": true,
+    "firewall_evidence": true,
+    "monitoring_samples": true,
+    "post_monitoring": true,
+    "expected_count": true,
+    "retrieval_complete": true,
+    "sequence_accounted": true,
+    "no_invalid": true,
+    "no_unexpected": true
+  }
+}

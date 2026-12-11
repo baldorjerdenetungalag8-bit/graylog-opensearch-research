@@ -1,0 +1,1857 @@
+{
+  "v": 1,
+  "id": "3e0c2528-38e4-42c1-ab8c-908d8d82e00b",
+  "rev": 2,
+  "name": "BKK - Server Log Analysis Final",
+  "summary": "T08 centralized Linux and Windows log analysis",
+  "description": "Dashboard-only content pack. Uses existing source values linux-server and windows-server. No infrastructure entities or alert definitions are installed. Counts include replay data. Service and OOM candidates require validation.",
+  "vendor": "BKK",
+  "url": "",
+  "parameters": [],
+  "entities": [
+    {
+      "v": "1",
+      "type": {
+        "name": "dashboard",
+        "version": "2"
+      },
+      "id": "e25b1628-8090-4b91-bb39-5747e0014981",
+      "data": {
+        "summary": {
+          "@type": "string",
+          "@value": "Centralized monitoring and analysis of two lab servers"
+        },
+        "search": {
+          "queries": [
+            {
+              "id": "5a9ce019-b226-4a50-8535-3c94a8eeec4b",
+              "timerange": {
+                "type": "relative",
+                "from": 86400
+              },
+              "filters": [],
+              "query": {
+                "type": "elasticsearch",
+                "query_string": ""
+              },
+              "search_types": [
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "values",
+                      "fields": [
+                        "source"
+                      ],
+                      "limit": 2,
+                      "skip_empty_values": false
+                    }
+                  ],
+                  "column_groups": [],
+                  "sort": [],
+                  "id": "51d1cb6f-3e4c-42ed-877e-a5bf96c8bb22",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "(source:\"linux-server\" OR source:\"windows-server\")"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "values",
+                      "fields": [
+                        "source"
+                      ],
+                      "limit": 2,
+                      "skip_empty_values": false
+                    }
+                  ],
+                  "column_groups": [],
+                  "sort": [],
+                  "id": "c75c4378-e304-4092-b12b-aa412ab5a106",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "(source:\"linux-server\" OR source:\"windows-server\")"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "time",
+                      "fields": [
+                        "timestamp"
+                      ],
+                      "interval": {
+                        "type": "auto",
+                        "scaling": 1.0
+                      }
+                    }
+                  ],
+                  "column_groups": [
+                    {
+                      "type": "values",
+                      "fields": [
+                        "source"
+                      ],
+                      "limit": 2,
+                      "skip_empty_values": false
+                    }
+                  ],
+                  "sort": [],
+                  "id": "8db5b3e4-963f-4d64-b7f2-bea1eddc0aa0",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "(source:\"linux-server\" OR source:\"windows-server\")"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "messages",
+                  "name": null,
+                  "offset": 0,
+                  "limit": 50,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "field": "timestamp",
+                      "order": "DESC"
+                    }
+                  ],
+                  "id": "4d0a8095-7f01-4199-80b3-581ac2aa2e34",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "(source:\"linux-server\" OR source:\"windows-server\")"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 900
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                }
+              ]
+            },
+            {
+              "id": "d2612a23-f343-4798-884f-d72b961ff821",
+              "timerange": {
+                "type": "relative",
+                "from": 86400
+              },
+              "filters": [],
+              "query": {
+                "type": "elasticsearch",
+                "query_string": ""
+              },
+              "search_types": [
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "time",
+                      "fields": [
+                        "timestamp"
+                      ],
+                      "interval": {
+                        "type": "auto",
+                        "scaling": 1.0
+                      }
+                    }
+                  ],
+                  "column_groups": [],
+                  "sort": [],
+                  "id": "f8c44d2b-3159-4821-b4ba-0ed8f414c59d",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"linux-server\" AND message:\"Failed password\""
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "values",
+                      "fields": [
+                        "ssh_username"
+                      ],
+                      "limit": 10,
+                      "skip_empty_values": false
+                    }
+                  ],
+                  "column_groups": [],
+                  "sort": [
+                    {
+                      "type": "series",
+                      "field": "count()",
+                      "direction": "Descending"
+                    }
+                  ],
+                  "id": "292f8d66-340f-49a8-b642-6b1896032a77",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"linux-server\" AND message:\"Failed password\" AND _exists_:ssh_username"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "values",
+                      "fields": [
+                        "ssh_src_ip"
+                      ],
+                      "limit": 10,
+                      "skip_empty_values": false
+                    }
+                  ],
+                  "column_groups": [],
+                  "sort": [
+                    {
+                      "type": "series",
+                      "field": "count()",
+                      "direction": "Descending"
+                    }
+                  ],
+                  "id": "38db12e3-d73b-4768-b977-f47d1d94484f",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"linux-server\" AND message:\"Failed password\" AND _exists_:ssh_src_ip"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "messages",
+                  "name": null,
+                  "offset": 0,
+                  "limit": 50,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "field": "timestamp",
+                      "order": "DESC"
+                    }
+                  ],
+                  "id": "c0e97528-679e-42ad-93c4-60474d3d9727",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"linux-server\" AND message:\"Failed password\""
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "messages",
+                  "name": null,
+                  "offset": 0,
+                  "limit": 50,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "field": "timestamp",
+                      "order": "DESC"
+                    }
+                  ],
+                  "id": "d206e6a6-ea0d-4a2f-8fbb-bd5c09dc4406",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"linux-server\" AND (message:\"Failed to start\" OR message:\"Failed with result\" OR message:\"Main process exited\")"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "messages",
+                  "name": null,
+                  "offset": 0,
+                  "limit": 50,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "field": "timestamp",
+                      "order": "DESC"
+                    }
+                  ],
+                  "id": "ca25f2a7-728e-4549-980c-1059e6e9278b",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"linux-server\" AND (message:\"Out of memory\" OR message:\"oom-kill\" OR message:\"Killed process\")"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                }
+              ]
+            },
+            {
+              "id": "884bca0d-f053-4e3d-b604-c116bfe1c8ae",
+              "timerange": {
+                "type": "relative",
+                "from": 86400
+              },
+              "filters": [],
+              "query": {
+                "type": "elasticsearch",
+                "query_string": ""
+              },
+              "search_types": [
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "time",
+                      "fields": [
+                        "timestamp"
+                      ],
+                      "interval": {
+                        "type": "auto",
+                        "scaling": 1.0
+                      }
+                    }
+                  ],
+                  "column_groups": [
+                    {
+                      "type": "values",
+                      "fields": [
+                        "EventID"
+                      ],
+                      "limit": 2,
+                      "skip_empty_values": false
+                    }
+                  ],
+                  "sort": [],
+                  "id": "e266a126-c191-41bc-a05f-3f06cee7a397",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"windows-server\" AND Channel:Security AND EventID:(4624 OR 4625)"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "values",
+                      "fields": [
+                        "Channel"
+                      ],
+                      "limit": 10,
+                      "skip_empty_values": false
+                    }
+                  ],
+                  "column_groups": [],
+                  "sort": [],
+                  "id": "8cb9db40-3462-4e86-8ad5-6f2147527c36",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"windows-server\" AND _exists_:Channel"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "values",
+                      "fields": [
+                        "TargetUserName"
+                      ],
+                      "limit": 10,
+                      "skip_empty_values": false
+                    }
+                  ],
+                  "column_groups": [],
+                  "sort": [
+                    {
+                      "type": "series",
+                      "field": "count()",
+                      "direction": "Descending"
+                    }
+                  ],
+                  "id": "e742f2cc-5f71-4fa6-a439-d610b8db804f",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"windows-server\" AND Channel:Security AND EventID:4625 AND _exists_:TargetUserName"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "values",
+                      "fields": [
+                        "IpAddress"
+                      ],
+                      "limit": 10,
+                      "skip_empty_values": false
+                    }
+                  ],
+                  "column_groups": [],
+                  "sort": [
+                    {
+                      "type": "series",
+                      "field": "count()",
+                      "direction": "Descending"
+                    }
+                  ],
+                  "id": "ac6bc967-22e8-49e3-a12d-ccc73efba8ea",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"windows-server\" AND Channel:Security AND EventID:4625 AND _exists_:IpAddress AND NOT IpAddress:\"-\""
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "pivot",
+                  "name": "chart",
+                  "column_limit": null,
+                  "row_limit": null,
+                  "series": [
+                    {
+                      "type": "count",
+                      "id": "count()",
+                      "field": null
+                    }
+                  ],
+                  "rollup": false,
+                  "row_groups": [
+                    {
+                      "type": "values",
+                      "fields": [
+                        "EventID"
+                      ],
+                      "limit": 10,
+                      "skip_empty_values": false
+                    }
+                  ],
+                  "column_groups": [],
+                  "sort": [
+                    {
+                      "type": "series",
+                      "field": "count()",
+                      "direction": "Descending"
+                    }
+                  ],
+                  "id": "09526758-9f31-42d1-8c71-56fcca47cf85",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"windows-server\" AND _exists_:EventID"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "messages",
+                  "name": null,
+                  "offset": 0,
+                  "limit": 50,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "field": "timestamp",
+                      "order": "DESC"
+                    }
+                  ],
+                  "id": "dc2b41f4-3137-418b-aafa-ba19a9cafa3b",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"windows-server\" AND Channel:Security AND EventID:4625"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                },
+                {
+                  "type": "messages",
+                  "name": null,
+                  "offset": 0,
+                  "limit": 50,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "field": "timestamp",
+                      "order": "DESC"
+                    }
+                  ],
+                  "id": "373ca818-1a62-4ab7-85aa-4dd598d61898",
+                  "query": {
+                    "type": "elasticsearch",
+                    "query_string": "source:\"windows-server\" AND Channel:System AND EventID:(7000 OR 7001 OR 7031 OR 7034)"
+                  },
+                  "timerange": {
+                    "type": "relative",
+                    "from": 86400
+                  },
+                  "streams": [],
+                  "stream_categories": [],
+                  "filter": null,
+                  "filters": []
+                }
+              ]
+            }
+          ],
+          "parameters": [],
+          "requires": {},
+          "owner": "admin",
+          "created_at": "2026-12-09T12:42:47.732Z"
+        },
+        "created_at": "2026-12-09T12:42:47.732Z",
+        "requires": {},
+        "state": {
+          "5a9ce019-b226-4a50-8535-3c94a8eeec4b": {
+            "selected_fields": null,
+            "static_message_list_id": null,
+            "titles": {
+              "widget": {
+                "7400d52a-dff8-46be-b580-fb4cbe2f2865": "Message Statistics | 24h",
+                "26011ed9-b0dd-4cc0-8e53-25662a63cc6f": "Log Distribution | 24h",
+                "e832a08e-f1eb-44ea-818c-a2ea0641c010": "Log Volume by Server | 24h",
+                "56074147-cb63-4ce1-929b-b394e9a7b6b4": "Recent Server Events | 15m"
+              },
+              "tab": {
+                "title": "Overview"
+              }
+            },
+            "widgets": [
+              {
+                "id": "7400d52a-dff8-46be-b580-fb4cbe2f2865",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "(source:\"linux-server\" OR source:\"windows-server\")"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "source"
+                      ],
+                      "type": "values",
+                      "config": {
+                        "limit": 2
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [],
+                  "visualization": "table",
+                  "visualization_config": {
+                    "pinned_columns": []
+                  },
+                  "formatting_settings": null,
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "Exact message counts by source. Includes replay and operational logs.",
+                "context": null
+              },
+              {
+                "id": "26011ed9-b0dd-4cc0-8e53-25662a63cc6f",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "(source:\"linux-server\" OR source:\"windows-server\")"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "source"
+                      ],
+                      "type": "values",
+                      "config": {
+                        "limit": 2
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [],
+                  "visualization": "pie",
+                  "visualization_config": null,
+                  "formatting_settings": {
+                    "chart_colors": [
+                      {
+                        "field_name": "linux-server",
+                        "chart_color": "#4B77B3"
+                      },
+                      {
+                        "field_name": "windows-server",
+                        "chart_color": "#ED9E48"
+                      }
+                    ]
+                  },
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "Relative share of the two server sources.",
+                "context": null
+              },
+              {
+                "id": "e832a08e-f1eb-44ea-818c-a2ea0641c010",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "(source:\"linux-server\" OR source:\"windows-server\")"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "timestamp"
+                      ],
+                      "type": "time",
+                      "config": {
+                        "interval": {
+                          "type": "auto",
+                          "scaling": 1.0
+                        }
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [
+                    {
+                      "fields": [
+                        "source"
+                      ],
+                      "type": "values",
+                      "config": {
+                        "limit": 2
+                      }
+                    }
+                  ],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [],
+                  "visualization": "bar",
+                  "visualization_config": {
+                    "barmode": "group",
+                    "axis_type": "linear",
+                    "axis_config": {}
+                  },
+                  "formatting_settings": {
+                    "chart_colors": [
+                      {
+                        "field_name": "linux-server",
+                        "chart_color": "#4B77B3"
+                      },
+                      {
+                        "field_name": "windows-server",
+                        "chart_color": "#ED9E48"
+                      }
+                    ]
+                  },
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "Message counts per automatic time bucket, not messages per second.",
+                "context": null
+              },
+              {
+                "id": "56074147-cb63-4ce1-929b-b394e9a7b6b4",
+                "type": "messages",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 900
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "(source:\"linux-server\" OR source:\"windows-server\")"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "fields": [
+                    "timestamp",
+                    "source"
+                  ],
+                  "units": {},
+                  "show_message_row": true,
+                  "show_summary": true,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "type": "pivot",
+                      "field": "timestamp",
+                      "direction": "Descending"
+                    }
+                  ]
+                },
+                "description": "Recent original messages from both servers.",
+                "context": null
+              }
+            ],
+            "widget_mapping": {
+              "7400d52a-dff8-46be-b580-fb4cbe2f2865": [
+                "51d1cb6f-3e4c-42ed-877e-a5bf96c8bb22"
+              ],
+              "26011ed9-b0dd-4cc0-8e53-25662a63cc6f": [
+                "c75c4378-e304-4092-b12b-aa412ab5a106"
+              ],
+              "e832a08e-f1eb-44ea-818c-a2ea0641c010": [
+                "8db5b3e4-963f-4d64-b7f2-bea1eddc0aa0"
+              ],
+              "56074147-cb63-4ce1-929b-b394e9a7b6b4": [
+                "4d0a8095-7f01-4199-80b3-581ac2aa2e34"
+              ]
+            },
+            "positions": {
+              "7400d52a-dff8-46be-b580-fb4cbe2f2865": {
+                "col": 1,
+                "row": 1,
+                "width": 8,
+                "height": 2
+              },
+              "26011ed9-b0dd-4cc0-8e53-25662a63cc6f": {
+                "col": 9,
+                "row": 1,
+                "width": 4,
+                "height": 6
+              },
+              "e832a08e-f1eb-44ea-818c-a2ea0641c010": {
+                "col": 1,
+                "row": 3,
+                "width": 8,
+                "height": 4
+              },
+              "56074147-cb63-4ce1-929b-b394e9a7b6b4": {
+                "col": 1,
+                "row": 7,
+                "width": 12,
+                "height": 5
+              }
+            },
+            "formatting": {
+              "highlighting": []
+            },
+            "display_mode_settings": {
+              "positions": {}
+            }
+          },
+          "d2612a23-f343-4798-884f-d72b961ff821": {
+            "selected_fields": null,
+            "static_message_list_id": null,
+            "titles": {
+              "widget": {
+                "753f469b-f2e9-402e-9e1a-08fc4853470d": "SSH Failed Login Trend | 24h",
+                "f461aada-2cf5-4a7c-8ce6-3725cdda1601": "Failed Login by Username | 24h",
+                "fe47a3d1-a074-45f4-8d95-e34a15eb9043": "Failed Login by Source IP | 24h",
+                "cab6364d-beae-431c-a127-12bbbfd53ec2": "Recent SSH Failed Login | 24h",
+                "a5f84eca-48ac-4cfc-af62-f929952d3b51": "Service Failure Candidates | 24h",
+                "2204f760-2eb7-4d58-b3d8-26805503af6c": "OOM Candidates | 24h"
+              },
+              "tab": {
+                "title": "Linux Analysis"
+              }
+            },
+            "widgets": [
+              {
+                "id": "753f469b-f2e9-402e-9e1a-08fc4853470d",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"linux-server\" AND message:\"Failed password\""
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "timestamp"
+                      ],
+                      "type": "time",
+                      "config": {
+                        "interval": {
+                          "type": "auto",
+                          "scaling": 1.0
+                        }
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [],
+                  "visualization": "bar",
+                  "visualization_config": {
+                    "barmode": "group",
+                    "axis_type": "linear",
+                    "axis_config": {}
+                  },
+                  "formatting_settings": null,
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "Messages containing Failed password; counts messages, not unique incidents.",
+                "context": null
+              },
+              {
+                "id": "f461aada-2cf5-4a7c-8ce6-3725cdda1601",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"linux-server\" AND message:\"Failed password\" AND _exists_:ssh_username"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "ssh_username"
+                      ],
+                      "type": "values",
+                      "config": {
+                        "limit": 10
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [
+                    {
+                      "type": "series",
+                      "field": "count()",
+                      "direction": "Descending"
+                    }
+                  ],
+                  "visualization": "table",
+                  "visualization_config": {
+                    "pinned_columns": []
+                  },
+                  "formatting_settings": null,
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "Top extracted SSH usernames. Missing fields are excluded.",
+                "context": null
+              },
+              {
+                "id": "fe47a3d1-a074-45f4-8d95-e34a15eb9043",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"linux-server\" AND message:\"Failed password\" AND _exists_:ssh_src_ip"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "ssh_src_ip"
+                      ],
+                      "type": "values",
+                      "config": {
+                        "limit": 10
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [
+                    {
+                      "type": "series",
+                      "field": "count()",
+                      "direction": "Descending"
+                    }
+                  ],
+                  "visualization": "table",
+                  "visualization_config": {
+                    "pinned_columns": []
+                  },
+                  "formatting_settings": null,
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "Top extracted SSH client addresses.",
+                "context": null
+              },
+              {
+                "id": "cab6364d-beae-431c-a127-12bbbfd53ec2",
+                "type": "messages",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"linux-server\" AND message:\"Failed password\""
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "fields": [
+                    "timestamp",
+                    "ssh_username",
+                    "ssh_src_ip"
+                  ],
+                  "units": {},
+                  "show_message_row": true,
+                  "show_summary": true,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "type": "pivot",
+                      "field": "timestamp",
+                      "direction": "Descending"
+                    }
+                  ]
+                },
+                "description": "Original failed-password messages with extracted fields when present.",
+                "context": null
+              },
+              {
+                "id": "a5f84eca-48ac-4cfc-af62-f929952d3b51",
+                "type": "messages",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"linux-server\" AND (message:\"Failed to start\" OR message:\"Failed with result\" OR message:\"Main process exited\")"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "fields": [
+                    "timestamp",
+                    "source"
+                  ],
+                  "units": {},
+                  "show_message_row": true,
+                  "show_summary": true,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "type": "pivot",
+                      "field": "timestamp",
+                      "direction": "Descending"
+                    }
+                  ]
+                },
+                "description": "Candidate failure phrases; validate in T08.4.",
+                "context": null
+              },
+              {
+                "id": "2204f760-2eb7-4d58-b3d8-26805503af6c",
+                "type": "messages",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"linux-server\" AND (message:\"Out of memory\" OR message:\"oom-kill\" OR message:\"Killed process\")"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "fields": [
+                    "timestamp",
+                    "source"
+                  ],
+                  "units": {},
+                  "show_message_row": true,
+                  "show_summary": true,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "type": "pivot",
+                      "field": "timestamp",
+                      "direction": "Descending"
+                    }
+                  ]
+                },
+                "description": "Candidate OOM phrases; validate in T08.5.",
+                "context": null
+              }
+            ],
+            "widget_mapping": {
+              "753f469b-f2e9-402e-9e1a-08fc4853470d": [
+                "f8c44d2b-3159-4821-b4ba-0ed8f414c59d"
+              ],
+              "f461aada-2cf5-4a7c-8ce6-3725cdda1601": [
+                "292f8d66-340f-49a8-b642-6b1896032a77"
+              ],
+              "fe47a3d1-a074-45f4-8d95-e34a15eb9043": [
+                "38db12e3-d73b-4768-b977-f47d1d94484f"
+              ],
+              "cab6364d-beae-431c-a127-12bbbfd53ec2": [
+                "c0e97528-679e-42ad-93c4-60474d3d9727"
+              ],
+              "a5f84eca-48ac-4cfc-af62-f929952d3b51": [
+                "d206e6a6-ea0d-4a2f-8fbb-bd5c09dc4406"
+              ],
+              "2204f760-2eb7-4d58-b3d8-26805503af6c": [
+                "ca25f2a7-728e-4549-980c-1059e6e9278b"
+              ]
+            },
+            "positions": {
+              "753f469b-f2e9-402e-9e1a-08fc4853470d": {
+                "col": 1,
+                "row": 1,
+                "width": 8,
+                "height": 4
+              },
+              "f461aada-2cf5-4a7c-8ce6-3725cdda1601": {
+                "col": 9,
+                "row": 1,
+                "width": 4,
+                "height": 4
+              },
+              "fe47a3d1-a074-45f4-8d95-e34a15eb9043": {
+                "col": 1,
+                "row": 5,
+                "width": 4,
+                "height": 5
+              },
+              "cab6364d-beae-431c-a127-12bbbfd53ec2": {
+                "col": 5,
+                "row": 5,
+                "width": 8,
+                "height": 5
+              },
+              "a5f84eca-48ac-4cfc-af62-f929952d3b51": {
+                "col": 1,
+                "row": 10,
+                "width": 6,
+                "height": 5
+              },
+              "2204f760-2eb7-4d58-b3d8-26805503af6c": {
+                "col": 7,
+                "row": 10,
+                "width": 6,
+                "height": 5
+              }
+            },
+            "formatting": {
+              "highlighting": []
+            },
+            "display_mode_settings": {
+              "positions": {}
+            }
+          },
+          "884bca0d-f053-4e3d-b604-c116bfe1c8ae": {
+            "selected_fields": null,
+            "static_message_list_id": null,
+            "titles": {
+              "widget": {
+                "64a58372-6512-478d-9732-bfa2b585deb3": "Security Logon Trend | 4624 / 4625",
+                "f541f193-b85a-42f0-a371-e41074dac8fd": "Events by Channel | 24h",
+                "7344c38f-083a-483e-bb67-1307ede6331a": "Failed Logon by Account | 24h",
+                "0b359f5b-06a9-4be8-847b-69175ecc6f37": "Failed Logon by IP | 24h",
+                "110e54bf-8110-4e95-aec4-5f826be30521": "Top Windows Event IDs | 24h",
+                "9f746de7-3726-4e3d-9ae9-ed0cb3baa07e": "Recent Failed Logon | 4625",
+                "b637eb9c-0978-4acd-8fc5-ce420133407d": "Service Failure Candidates | 24h"
+              },
+              "tab": {
+                "title": "Windows Analysis"
+              }
+            },
+            "widgets": [
+              {
+                "id": "64a58372-6512-478d-9732-bfa2b585deb3",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"windows-server\" AND Channel:Security AND EventID:(4624 OR 4625)"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "timestamp"
+                      ],
+                      "type": "time",
+                      "config": {
+                        "interval": {
+                          "type": "auto",
+                          "scaling": 1.0
+                        }
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [
+                    {
+                      "fields": [
+                        "EventID"
+                      ],
+                      "type": "values",
+                      "config": {
+                        "limit": 2
+                      }
+                    }
+                  ],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [],
+                  "visualization": "bar",
+                  "visualization_config": {
+                    "barmode": "group",
+                    "axis_type": "linear",
+                    "axis_config": {}
+                  },
+                  "formatting_settings": {
+                    "chart_colors": [
+                      {
+                        "field_name": "4624",
+                        "chart_color": "#45866B"
+                      },
+                      {
+                        "field_name": "4625",
+                        "chart_color": "#C44E52"
+                      }
+                    ]
+                  },
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "Successful and failed Windows logon events by time bucket.",
+                "context": null
+              },
+              {
+                "id": "f541f193-b85a-42f0-a371-e41074dac8fd",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"windows-server\" AND _exists_:Channel"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "Channel"
+                      ],
+                      "type": "values",
+                      "config": {
+                        "limit": 10
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [],
+                  "visualization": "pie",
+                  "visualization_config": null,
+                  "formatting_settings": null,
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "Distribution of populated Channel values.",
+                "context": null
+              },
+              {
+                "id": "7344c38f-083a-483e-bb67-1307ede6331a",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"windows-server\" AND Channel:Security AND EventID:4625 AND _exists_:TargetUserName"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "TargetUserName"
+                      ],
+                      "type": "values",
+                      "config": {
+                        "limit": 10
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [
+                    {
+                      "type": "series",
+                      "field": "count()",
+                      "direction": "Descending"
+                    }
+                  ],
+                  "visualization": "table",
+                  "visualization_config": {
+                    "pinned_columns": []
+                  },
+                  "formatting_settings": null,
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "",
+                "context": null
+              },
+              {
+                "id": "0b359f5b-06a9-4be8-847b-69175ecc6f37",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"windows-server\" AND Channel:Security AND EventID:4625 AND _exists_:IpAddress AND NOT IpAddress:\"-\""
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "IpAddress"
+                      ],
+                      "type": "values",
+                      "config": {
+                        "limit": 10
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [
+                    {
+                      "type": "series",
+                      "field": "count()",
+                      "direction": "Descending"
+                    }
+                  ],
+                  "visualization": "table",
+                  "visualization_config": {
+                    "pinned_columns": []
+                  },
+                  "formatting_settings": null,
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "",
+                "context": null
+              },
+              {
+                "id": "110e54bf-8110-4e95-aec4-5f826be30521",
+                "type": "aggregation",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"windows-server\" AND _exists_:EventID"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "row_pivots": [
+                    {
+                      "fields": [
+                        "EventID"
+                      ],
+                      "type": "values",
+                      "config": {
+                        "limit": 10
+                      }
+                    }
+                  ],
+                  "units": {},
+                  "column_pivots": [],
+                  "series": [
+                    {
+                      "config": {
+                        "name": null,
+                        "thresholds": []
+                      },
+                      "function": "count()"
+                    }
+                  ],
+                  "sort": [
+                    {
+                      "type": "series",
+                      "field": "count()",
+                      "direction": "Descending"
+                    }
+                  ],
+                  "visualization": "table",
+                  "visualization_config": {
+                    "pinned_columns": []
+                  },
+                  "formatting_settings": null,
+                  "rollup": false,
+                  "event_annotation": false,
+                  "row_limit": null,
+                  "column_limit": null
+                },
+                "description": "",
+                "context": null
+              },
+              {
+                "id": "9f746de7-3726-4e3d-9ae9-ed0cb3baa07e",
+                "type": "messages",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"windows-server\" AND Channel:Security AND EventID:4625"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "fields": [
+                    "timestamp",
+                    "EventID",
+                    "TargetUserName",
+                    "IpAddress",
+                    "Status"
+                  ],
+                  "units": {},
+                  "show_message_row": true,
+                  "show_summary": true,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "type": "pivot",
+                      "field": "timestamp",
+                      "direction": "Descending"
+                    }
+                  ]
+                },
+                "description": "Raw failed-logon events for verification.",
+                "context": null
+              },
+              {
+                "id": "b637eb9c-0978-4acd-8fc5-ce420133407d",
+                "type": "messages",
+                "filter": null,
+                "filters": [],
+                "timerange": {
+                  "type": "relative",
+                  "from": 86400
+                },
+                "query": {
+                  "type": "elasticsearch",
+                  "query_string": "source:\"windows-server\" AND Channel:System AND EventID:(7000 OR 7001 OR 7031 OR 7034)"
+                },
+                "streams": [],
+                "stream_categories": [],
+                "config": {
+                  "fields": [
+                    "timestamp",
+                    "EventID",
+                    "SourceName"
+                  ],
+                  "units": {},
+                  "show_message_row": true,
+                  "show_summary": true,
+                  "decorators": [],
+                  "sort": [
+                    {
+                      "type": "pivot",
+                      "field": "timestamp",
+                      "direction": "Descending"
+                    }
+                  ]
+                },
+                "description": "System events 7000, 7001, 7031, 7034; validate in T08.4.",
+                "context": null
+              }
+            ],
+            "widget_mapping": {
+              "64a58372-6512-478d-9732-bfa2b585deb3": [
+                "e266a126-c191-41bc-a05f-3f06cee7a397"
+              ],
+              "f541f193-b85a-42f0-a371-e41074dac8fd": [
+                "8cb9db40-3462-4e86-8ad5-6f2147527c36"
+              ],
+              "7344c38f-083a-483e-bb67-1307ede6331a": [
+                "e742f2cc-5f71-4fa6-a439-d610b8db804f"
+              ],
+              "0b359f5b-06a9-4be8-847b-69175ecc6f37": [
+                "ac6bc967-22e8-49e3-a12d-ccc73efba8ea"
+              ],
+              "110e54bf-8110-4e95-aec4-5f826be30521": [
+                "09526758-9f31-42d1-8c71-56fcca47cf85"
+              ],
+              "9f746de7-3726-4e3d-9ae9-ed0cb3baa07e": [
+                "dc2b41f4-3137-418b-aafa-ba19a9cafa3b"
+              ],
+              "b637eb9c-0978-4acd-8fc5-ce420133407d": [
+                "373ca818-1a62-4ab7-85aa-4dd598d61898"
+              ]
+            },
+            "positions": {
+              "64a58372-6512-478d-9732-bfa2b585deb3": {
+                "col": 1,
+                "row": 1,
+                "width": 8,
+                "height": 4
+              },
+              "f541f193-b85a-42f0-a371-e41074dac8fd": {
+                "col": 9,
+                "row": 1,
+                "width": 4,
+                "height": 4
+              },
+              "7344c38f-083a-483e-bb67-1307ede6331a": {
+                "col": 1,
+                "row": 5,
+                "width": 4,
+                "height": 4
+              },
+              "0b359f5b-06a9-4be8-847b-69175ecc6f37": {
+                "col": 5,
+                "row": 5,
+                "width": 4,
+                "height": 4
+              },
+              "110e54bf-8110-4e95-aec4-5f826be30521": {
+                "col": 9,
+                "row": 5,
+                "width": 4,
+                "height": 4
+              },
+              "9f746de7-3726-4e3d-9ae9-ed0cb3baa07e": {
+                "col": 1,
+                "row": 9,
+                "width": 12,
+                "height": 5
+              },
+              "b637eb9c-0978-4acd-8fc5-ce420133407d": {
+                "col": 1,
+                "row": 14,
+                "width": 12,
+                "height": 5
+              }
+            },
+            "formatting": {
+              "highlighting": []
+            },
+            "display_mode_settings": {
+              "positions": {}
+            }
+          }
+        },
+        "properties": [],
+        "owner": "admin",
+        "title": {
+          "@type": "string",
+          "@value": "BKK - Server Log Analysis Final"
+        },
+        "type": "DASHBOARD",
+        "description": {
+          "@type": "string",
+          "@value": "T08 dashboard: Overview, Linux Analysis and Windows Analysis. Source-filtered read-only visualizations; no new inputs, streams, index sets or alerts."
+        }
+      },
+      "constraints": [
+        {
+          "type": "server-version",
+          "version": ">=7.2.0"
+        }
+      ]
+    }
+  ]
+}

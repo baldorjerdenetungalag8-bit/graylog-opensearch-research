@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "timestamp": "2026-12-01T01:03:38.589302+08:00",
+    "run_id": "T02ALWAYSL100047E9941FL",
+    "index": "graylog_7",
+    "expected": 60000,
+    "indexed": 60000,
+    "retrieved": 60000,
+    "unique": 60000,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpected": 0,
+    "invalid": 0,
+    "completeness_pct": 100.0,
+    "search_pages": 12,
+    "first_page_took_ms": 262,
+    "total_pages_took_ms": 2980,
+    "client_retrieval_ms": 6496.58,
+    "status": "PASS"
+  },
+  "missing_sequences": [],
+  "unexpected_sequences": [],
+  "duplicate_sequences": {},
+  "page_took_ms": [
+    262,
+    284,
+    200,
+    253,
+    297,
+    269,
+    247,
+    243,
+    275,
+    236,
+    179,
+    235
+  ]
+}

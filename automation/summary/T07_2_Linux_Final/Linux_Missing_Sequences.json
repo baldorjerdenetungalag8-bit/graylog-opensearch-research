@@ -1,0 +1,134 @@
+[
+  {
+    "phase": "T07C01",
+    "run_id": "T07C01L100E7D3963EL",
+    "missing_ranges": [],
+    "original_indexed": 18000,
+    "late_indexed": 18000
+  },
+  {
+    "phase": "T07C02",
+    "run_id": "T07C02L10032A2B80DL",
+    "missing_ranges": [],
+    "original_indexed": 18000,
+    "late_indexed": 18000
+  },
+  {
+    "phase": "T07C03",
+    "run_id": "T07C03L100EA7DB689L",
+    "missing_ranges": [],
+    "original_indexed": 18000,
+    "late_indexed": 18000
+  },
+  {
+    "phase": "T07D01",
+    "run_id": "T07D01L100891FD294L",
+    "missing_ranges": [
+      {
+        "start": 6007,
+        "end": 14955,
+        "count": 8949
+      }
+    ],
+    "original_indexed": 9051,
+    "late_indexed": 9051
+  },
+  {
+    "phase": "T07D02",
+    "run_id": "T07D02L10098C1FB9BL",
+    "missing_ranges": [
+      {
+        "start": 5995,
+        "end": 14990,
+        "count": 8996
+      }
+    ],
+    "original_indexed": 9004,
+    "late_indexed": 9004
+  },
+  {
+    "phase": "T07D03",
+    "run_id": "T07D03L100C30D1A00L",
+    "missing_ranges": [
+      {
+        "start": 5996,
+        "end": 14994,
+        "count": 8999
+      }
+    ],
+    "original_indexed": 9001,
+    "late_indexed": 9001
+  },
+  {
+    "phase": "T07E01",
+    "run_id": "T07E01L10055FC9F75L",
+    "missing_ranges": [
+      {
+        "start": 5995,
+        "end": 5995,
+        "count": 1
+      }
+    ],
+    "original_indexed": 17999,
+    "late_indexed": 17999
+  },
+  {
+    "phase": "T07E02",
+    "run_id": "T07E02L10085CB986BL",
+    "missing_ranges": [
+      {
+        "start": 5996,
+        "end": 5996,
+        "count": 1
+      }
+    ],
+    "original_indexed": 17999,
+    "late_indexed": 17999
+  },
+  {
+    "phase": "T07E03",
+    "run_id": "T07E03L100CAAEA2A3L",
+    "missing_ranges": [
+      {
+        "start": 5997,
+        "end": 5997,
+        "count": 1
+      }
+    ],
+    "original_indexed": 17999,
+    "late_indexed": 17999
+  },
+  {
+    "phase": "T07F01",
+    "run_id": "T07F01L100CFDE2D14L",
+    "missing_ranges": [
+      {
+        "start": 5995,
+        "end": 5995,
+        "count": 1
+      }
+    ],
+    "original_indexed": 17999,
+    "late_indexed": 17999
+  },
+  {
+    "phase": "T07F02",
+    "run_id": "T07F02L1008463C92AL",
+    "missing_ranges": [],
+    "original_indexed": 18000,
+    "late_indexed": 18000
+  },
+  {
+    "phase": "T07F03",
+    "run_id": "T07F03L1004533D366L",
+    "missing_ranges": [
+      {
+        "start": 5996,
+        "end": 5996,
+        "count": 1
+      }
+    ],
+    "original_indexed": 17999,
+    "late_indexed": 17999
+  }
+]

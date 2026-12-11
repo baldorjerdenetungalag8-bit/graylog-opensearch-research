@@ -1,0 +1,56 @@
+[
+  {
+    "phase": "T07G01",
+    "run_id": "T07G01W10011625945W",
+    "missing_sequences": [],
+    "original_indexed": 18000,
+    "late_indexed": 18000,
+    "late_check_utc": "2026-12-09T11:41:35.301295+00:00"
+  },
+  {
+    "phase": "T07G02",
+    "run_id": "T07G02W1006A8B5247W",
+    "missing_sequences": [],
+    "original_indexed": 18000,
+    "late_indexed": 18000,
+    "late_check_utc": "2026-12-09T11:41:36.535684+00:00"
+  },
+  {
+    "phase": "T07G03",
+    "run_id": "T07G03W100914D2A74W",
+    "missing_sequences": [],
+    "original_indexed": 18000,
+    "late_indexed": 18000,
+    "late_check_utc": "2026-12-09T11:41:37.736730+00:00"
+  },
+  {
+    "phase": "T07H01",
+    "run_id": "T07H01W1003D563978W",
+    "missing_sequences": [
+      5913
+    ],
+    "original_indexed": 17999,
+    "late_indexed": 17999,
+    "late_check_utc": "2026-12-09T11:41:39.011892+00:00"
+  },
+  {
+    "phase": "T07H02",
+    "run_id": "T07H02W10089044F17W",
+    "missing_sequences": [
+      5890
+    ],
+    "original_indexed": 17999,
+    "late_indexed": 17999,
+    "late_check_utc": "2026-12-09T11:41:40.258249+00:00"
+  },
+  {
+    "phase": "T07H03",
+    "run_id": "T07H03W1000B502871W",
+    "missing_sequences": [
+      5855
+    ],
+    "original_indexed": 17999,
+    "late_indexed": 17999,
+    "late_check_utc": "2026-12-09T11:41:41.471710+00:00"
+  }
+]

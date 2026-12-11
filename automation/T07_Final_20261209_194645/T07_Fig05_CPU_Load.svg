@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial" fill="#222">
+<text x="550" y="36" text-anchor="middle" font-size="24">Mean container CPU under concurrent load</text>
+<text x="95" y="65" font-size="15">CPU percent</text>
+<line x1="95" y1="540.0" x2="1025" y2="540.0" stroke="#dddddd"/>
+<text x="85" y="545.0" text-anchor="end" font-size="14">0.00</text>
+<line x1="95" y1="448.0" x2="1025" y2="448.0" stroke="#dddddd"/>
+<text x="85" y="453.0" text-anchor="end" font-size="14">60.00</text>
+<line x1="95" y1="356.0" x2="1025" y2="356.0" stroke="#dddddd"/>
+<text x="85" y="361.0" text-anchor="end" font-size="14">120.00</text>
+<line x1="95" y1="264.0" x2="1025" y2="264.0" stroke="#dddddd"/>
+<text x="85" y="269.0" text-anchor="end" font-size="14">180.00</text>
+<line x1="95" y1="172.0" x2="1025" y2="172.0" stroke="#dddddd"/>
+<text x="85" y="177.0" text-anchor="end" font-size="14">240.00</text>
+<line x1="95" y1="80.0" x2="1025" y2="80.0" stroke="#dddddd"/>
+<text x="85" y="85.0" text-anchor="end" font-size="14">300.00</text>
+<rect x="141.5" y="444.77877333333333" width="139.5" height="95.22122666666667" fill="#486b8a"/>
+<text x="211.25" y="434.77877333333333" text-anchor="middle" font-size="14">62.1008</text>
+<text x="211.25" y="570" text-anchor="middle" font-size="16">GL 200</text>
+<rect x="374.0" y="176.30836" width="139.5" height="363.69164" fill="#486b8a"/>
+<text x="443.75" y="166.30836" text-anchor="middle" font-size="14">237.1902</text>
+<text x="443.75" y="570" text-anchor="middle" font-size="16">GL 2000</text>
+<rect x="606.5" y="511.14021333333335" width="139.5" height="28.859786666666665" fill="#486b8a"/>
+<text x="676.25" y="501.14021333333335" text-anchor="middle" font-size="14">18.8216</text>
+<text x="676.25" y="570" text-anchor="middle" font-size="16">OS 200</text>
+<rect x="839.0" y="430.79201333333333" width="139.5" height="109.20798666666666" fill="#486b8a"/>
+<text x="908.75" y="420.79201333333333" text-anchor="middle" font-size="14">71.2226</text>
+<text x="908.75" y="570" text-anchor="middle" font-size="16">OS 2000</text>
+</g></svg>
